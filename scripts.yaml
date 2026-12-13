@@ -12,12 +12,16 @@ scripts:
     repoUrl: https://github.com/Framework-Forge/forge-appearance
     version: latest
     verifiedVersion: v5.7.2
-    releasePolicy: latest-stable
+    releasePolicy: locked-stable
     default: true
     isCore: true
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: v5.7.2
+      asset: forge-appearance-5.7.2-gratuito.zip
+      sha256: 2731c24c1cc7dfe0e46f38efaea38b17ba9c2938c8a340a2ef7f1af05b315ce4
   - id: forge_pack_clothing
     name: forge-pack-clothing
     slug: forge-pack-clothing
@@ -26,22 +30,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-pack-clothing."
     repoUrl: https://github.com/Framework-Forge/forge-pack-clothing
     version: latest
-    verifiedVersion: v1.0.2
-    releasePolicy: latest-stable
-    default: true
-    isCore: false
-    tags:
-      - forge
-      - padrão
-  - id: forge_backpack
-    name: forge-backpack
-    slug: forge-backpack
-    category: Forge
-    directory: "[forge]"
-    description: "Recurso padrão da Forge Framework: forge-backpack."
-    repoUrl: https://github.com/Framework-Forge/forge-backpack
-    version: latest
-    verifiedVersion: v1.0.5
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -56,7 +45,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-chat."
     repoUrl: https://github.com/Framework-Forge/forge-chat
     version: latest
-    verifiedVersion: v1.4.2
+    verifiedVersion: 1.4.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -71,7 +60,7 @@ scripts:
     description: Núcleo autoritativo da Forge Framework.
     repoUrl: https://github.com/Framework-Forge/forge-core
     version: latest
-    verifiedVersion: v1.1.4
+    verifiedVersion: 1.1.5
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -79,9 +68,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v1.1.4
-      asset: forge-core-1.1.4.zip
-      sha256: fabe2cbecb96119aa933731fdf7ff6d70e390499b4cdbd977627bfff55f102fc
+      tag: 1.1.5
+      asset: forge-core-1.1.5.zip
+      sha256: 50376dd42421ac180887172fb99378f2c02ab2aaf1f7b17cadb011136f1301e7
   - id: forge_crafting
     name: forge-crafting
     slug: forge-crafting
@@ -90,7 +79,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-crafting."
     repoUrl: https://github.com/Framework-Forge/forge-crafting
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -105,7 +94,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-dk."
     repoUrl: https://github.com/Framework-Forge/forge-dk
     version: latest
-    verifiedVersion: v2.0.2
+    verifiedVersion: 2.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -120,7 +109,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-garage."
     repoUrl: https://github.com/Framework-Forge/forge-garage
     version: latest
-    verifiedVersion: v1.4.7
+    verifiedVersion: 1.4.8
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -135,7 +124,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-hud."
     repoUrl: https://github.com/Framework-Forge/forge-hud
     version: latest
-    verifiedVersion: v2.2.2
+    verifiedVersion: 2.2.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -150,7 +139,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-jobcenter."
     repoUrl: https://github.com/Framework-Forge/forge-jobcenter
     version: latest
-    verifiedVersion: v1.2.2
+    verifiedVersion: 1.2.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -165,7 +154,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-loadscreen."
     repoUrl: https://github.com/Framework-Forge/forge-loadscreen
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -180,7 +169,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-pause."
     repoUrl: https://github.com/Framework-Forge/forge-pause
     version: latest
-    verifiedVersion: v0.1.2
+    verifiedVersion: 0.1.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -195,7 +184,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-radialmenu."
     repoUrl: https://github.com/Framework-Forge/forge-radialmenu
     version: latest
-    verifiedVersion: v0.1.2
+    verifiedVersion: 0.1.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -210,7 +199,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-siren."
     repoUrl: https://github.com/Framework-Forge/forge-siren
     version: latest
-    verifiedVersion: v2.0.2
+    verifiedVersion: 2.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -225,7 +214,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-smallresources."
     repoUrl: https://github.com/Framework-Forge/forge-smallresources
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -240,7 +229,7 @@ scripts:
     description: Integrações e compatibilidade pública da Forge Framework.
     repoUrl: https://github.com/Pierremoraes-ofc/pr_bridge
     version: latest
-    verifiedVersion: v1.4.10
+    verifiedVersion: 1.4.13
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -248,9 +237,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v1.4.10
-      asset: pr_bridge-1.4.10.zip
-      sha256: 5999aade68ee1312fed3d142cd105caab2a0f62a28e42984ec929b21d0c98fcb
+      tag: 1.4.13
+      asset: pr_bridge-1.4.13.zip
+      sha256: c6e0f85e3b891e997effa2b89d011eba5caf304a6cc8f554f215c39aab4b3bf8
   - id: forge_boss
     name: Forge Boss
     slug: forge-boss
@@ -260,12 +249,12 @@ scripts:
     repoUrl: https://github.com/Framework-Forge/forge-boss
     version: latest
     releasePolicy: latest-stable
-    packageStatus: missing-stable-package
     default: true
     isCore: false
     tags:
       - forge
       - padrão
+    verifiedVersion: 0.6.1
   - id: pr_animateConfig
     name: pr_animateConfig
     slug: pr_animateConfig
@@ -274,7 +263,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: pr_animateConfig."
     repoUrl: https://github.com/Pierremoraes-ofc/pr_animateConfig
     version: latest
-    verifiedVersion: v1.2.7
+    verifiedVersion: 1.2.8
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -289,7 +278,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: space_spawn."
     repoUrl: https://github.com/Framework-Forge/space_spawn
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: true
@@ -304,7 +293,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-housing."
     repoUrl: https://github.com/Framework-Forge/forge-housing
     version: latest
-    verifiedVersion: v2.0.10
+    verifiedVersion: 2.0.11
     releasePolicy: locked-stable
     default: true
     isCore: false
@@ -312,9 +301,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v2.0.10
-      asset: forge-housing-2.0.10.zip
-      sha256: 68bb5729c30afd746b30ab7eea7cc65909bc0ee77fd64715a2d28b3d7a542663
+      tag: 2.0.11
+      asset: forge-housing-2.0.11.zip
+      sha256: 63d561845bfb354d08e3bf9f0952c932d86c6ee2292ef846b2402ca5f621312e
   - id: forge_realtor
     name: forge-realtor
     slug: forge-realtor
@@ -323,7 +312,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-realtor."
     repoUrl: https://github.com/Framework-Forge/forge-realtor
     version: latest
-    verifiedVersion: v2.0.3
+    verifiedVersion: 2.0.4
     releasePolicy: locked-stable
     default: true
     isCore: false
@@ -331,9 +320,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v2.0.3
-      asset: forge-realtor-2.0.3.zip
-      sha256: fe851c6c2a78c00805075c52868305639e6568df2d1db57474a48eebf516fa84
+      tag: 2.0.4
+      asset: forge-realtor-2.0.4.zip
+      sha256: 37177eb8acc2003da5c21d85afaac92b0aa87437e7118312e85c1c30d07f44b8
   - id: bob74_ipl
     name: bob74_ipl
     slug: bob74_ipl
@@ -342,7 +331,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: bob74_ipl."
     repoUrl: https://github.com/Framework-Forge/bob74_ipl
     version: latest
-    verifiedVersion: v2.6.2
+    verifiedVersion: 2.6.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -357,7 +346,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: driver_license."
     repoUrl: https://github.com/Framework-Forge/driver_license
     version: latest
-    verifiedVersion: v1.1.2
+    verifiedVersion: 1.1.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -372,7 +361,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: paletopd."
     repoUrl: https://github.com/Framework-Forge/paletopd
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -387,7 +376,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: patoche_paleto_airport."
     repoUrl: https://github.com/Framework-Forge/patoche_paleto_airport
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -402,7 +391,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: prision_bolingbroke."
     repoUrl: https://github.com/Framework-Forge/prision_bolingbroke
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -417,7 +406,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: ox_doorlock."
     repoUrl: https://github.com/Framework-Forge/ox_doorlock
     version: latest
-    verifiedVersion: v1.22.3
+    verifiedVersion: 1.22.4
     releasePolicy: locked-stable
     default: true
     isCore: false
@@ -425,9 +414,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v1.22.3
-      asset: ox_doorlock-1.22.3.zip
-      sha256: c2feb475ea6d96980cacb62b666358c48be5a3b8adbe1a8e8198f7e8287efa97
+      tag: 1.22.4
+      asset: ox_doorlock-1.22.4.zip
+      sha256: c844b740b8263e5a61c891c0600514c3f86f9843aafec77e0f5d3390c23abb63
   - id: ox_inventory
     name: ox_inventory
     slug: ox_inventory
@@ -436,7 +425,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: ox_inventory."
     repoUrl: https://github.com/Framework-Forge/ox_inventory
     version: latest
-    verifiedVersion: v2.47.10
+    verifiedVersion: 2.47.11
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -444,9 +433,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v2.47.10
-      asset: ox_inventory-2.47.10.zip
-      sha256: c6d2bdd0f83719cb9b1a51cc88af7cee504dc1bb145d9bc278a2d9ff6c170ccd
+      tag: 2.47.11
+      asset: ox_inventory-2.47.11.zip
+      sha256: a2d4a18ca3a24a7410cb826f07851c01e8033a4c5ffb6022e594cc65b20a1d89
   - id: oxmysql
     name: oxmysql
     slug: oxmysql
@@ -455,7 +444,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: oxmysql."
     repoUrl: https://github.com/overextended/oxmysql
     version: latest
-    verifiedVersion: v2.14.3
+    verifiedVersion: v2.15.0
     releasePolicy: latest-stable
     default: true
     isCore: true
@@ -470,7 +459,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: ped_model."
     repoUrl: https://github.com/Framework-Forge/ped_model
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -485,7 +474,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: props."
     repoUrl: https://github.com/Framework-Forge/props
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -500,7 +489,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: glitch-minigames."
     repoUrl: https://github.com/Framework-Forge/glitch-minigames
     version: latest
-    verifiedVersion: v2.2.2
+    verifiedVersion: 2.2.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -515,7 +504,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: pr_3dsound."
     repoUrl: https://github.com/Pierremoraes-ofc/pr_3dsound
     version: latest
-    verifiedVersion: v4.0.2
+    verifiedVersion: 4.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -530,7 +519,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: ps-dispatch."
     repoUrl: https://github.com/Framework-Forge/ps-dispatch
     version: latest
-    verifiedVersion: v3.0.2
+    verifiedVersion: 3.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -545,7 +534,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: Renewed-Banking."
     repoUrl: https://github.com/Framework-Forge/Renewed-Banking
     version: latest
-    verifiedVersion: v2.1.6
+    verifiedVersion: 2.1.7
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -553,9 +542,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v2.1.6
-      asset: Renewed-Banking-2.1.6.zip
-      sha256: 06a0a19aa41b1b4af6afd528e61b48d10a90f36dd25cc939306b0af3b1f98be2
+      tag: 2.1.7
+      asset: Renewed-Banking-2.1.7.zip
+      sha256: cb1aef0923fc70c35d2de39f1193c79c892a5646e8b730d3172303a83a04e5a5
   - id: Renewed_Weathersync
     name: Renewed-Weathersync
     slug: Renewed-Weathersync
@@ -564,7 +553,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: Renewed-Weathersync."
     repoUrl: https://github.com/Framework-Forge/Renewed-Weathersync
     version: latest
-    verifiedVersion: v3.0.2
+    verifiedVersion: 3.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -594,7 +583,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: scully_emotemenu."
     repoUrl: https://github.com/Framework-Forge/scully_emotemenu
     version: latest
-    verifiedVersion: v2.0.11
+    verifiedVersion: 2.0.12
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -609,7 +598,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: Syn_Sit."
     repoUrl: https://github.com/Framework-Forge/Syn_Sit
     version: latest
-    verifiedVersion: v1.0.5
+    verifiedVersion: 1.0.6
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -624,7 +613,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: xt-prison."
     repoUrl: https://github.com/Framework-Forge/xt-prison
     version: latest
-    verifiedVersion: v1.4.10
+    verifiedVersion: 1.4.11
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -639,7 +628,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: cdn-fuel."
     repoUrl: https://github.com/Framework-Forge/cdn-fuel
     version: latest
-    verifiedVersion: v2.2.2
+    verifiedVersion: 2.2.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -654,7 +643,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: pr_carkeys."
     repoUrl: https://github.com/Pierremoraes-ofc/pr_carkeys
     version: latest
-    verifiedVersion: v1.3.3
+    verifiedVersion: 1.3.4
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -662,9 +651,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: v1.3.3
-      asset: pr_carkeys-1.3.3.zip
-      sha256: 506920835d713c62caafa88c62f7317575e8e9af9ff92c8a45c3bc14185ec3d0
+      tag: 1.3.4
+      asset: pr_carkeys-1.3.4.zip
+      sha256: dbb03d76baca9b41987f22d096cdef18cf36e730cad405d2672e3153de43d110
   - id: pr_mileage
     name: pr_mileage
     slug: pr_mileage
@@ -673,7 +662,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: pr_mileage."
     repoUrl: https://github.com/Pierremoraes-ofc/pr_mileage
     version: latest
-    verifiedVersion: v2.3.4
+    verifiedVersion: 2.3.5
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -703,7 +692,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-npwd-banking."
     repoUrl: https://github.com/Framework-Forge/forge-npwd-banking
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -718,7 +707,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-npwd-garage."
     repoUrl: https://github.com/Framework-Forge/forge-npwd-garage
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -733,7 +722,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-npwd-housing."
     repoUrl: https://github.com/Framework-Forge/forge-npwd-housing
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -748,7 +737,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-npwd-mail."
     repoUrl: https://github.com/Framework-Forge/forge-npwd-mail
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -763,7 +752,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-npwd-management."
     repoUrl: https://github.com/Framework-Forge/forge-npwd-management
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -778,7 +767,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-npwd-shop."
     repoUrl: https://github.com/Framework-Forge/forge-npwd-shop
     version: latest
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -793,7 +782,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-npwd-weather."
     repoUrl: https://github.com/Framework-Forge/forge-npwd-weather
     version: latest
-    verifiedVersion: v2.0.2
+    verifiedVersion: 2.0.3
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -808,7 +797,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: mm_radio."
     repoUrl: https://github.com/Framework-Forge/mm_radio
     version: latest
-    verifiedVersion: v0.2.3
+    verifiedVersion: 0.2.4
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -823,7 +812,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: pma-voice."
     repoUrl: https://github.com/Framework-Forge/pma-voice
     version: latest
-    verifiedVersion: v7.0.3
+    verifiedVersion: 7.0.4
     releasePolicy: latest-stable
     default: true
     isCore: true

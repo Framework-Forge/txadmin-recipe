@@ -14,6 +14,7 @@ allowedDirectories:
   - "[vehicle_system]"
   - "[voice]"
   - "[props-and-peds]"
+  - "[pierre]"
 scripts:
   - id: forge_product
     name: Forge Product
@@ -21,7 +22,7 @@ scripts:
     category: Forge
     repoUrl: https://github.com/Framework-Forge/forge-product
     directory: "[forge]"
-    packageStatus: missing-stable-package
+    verifiedVersion: 1.3.1
   - id: forge_rental
     name: Forge Rental
     slug: forge-rental
@@ -33,7 +34,7 @@ scripts:
       - aluguel
     repoUrl: https://github.com/Framework-Forge/forge-rental
     videoUrl: null
-    verifiedVersion: v0.1.2
+    verifiedVersion: 0.1.3
     directory: "[forge]"
   - id: forge_gym
     name: Forge Gym
@@ -46,7 +47,7 @@ scripts:
       - academia
     repoUrl: https://github.com/Framework-Forge/forge-gym
     videoUrl: null
-    verifiedVersion: v1.0.2
+    verifiedVersion: 1.0.3
     directory: "[forge]"
   - id: forge_fps
     name: Forge FPS
@@ -59,7 +60,7 @@ scripts:
       - desempenho
     repoUrl: https://github.com/Framework-Forge/forge-fps
     videoUrl: null
-    verifiedVersion: v1.3.3
+    verifiedVersion: 1.3.4
     directory: "[forge]"
   - id: pr_elevator
     name: pr_elevator
@@ -67,7 +68,7 @@ scripts:
     category: Complementos
     description: "Recurso padrão da Forge Framework: pr_elevator."
     repoUrl: https://github.com/Pierremoraes-ofc/pr_elevator
-    verifiedVersion: v1.1.4
+    verifiedVersion: 1.1.5
     tags:
       - forge
       - padrão
@@ -78,4 +79,36 @@ scripts:
     category: Forge
     repoUrl: https://github.com/Framework-Forge/forge-sk8
     directory: "[forge]"
-    packageStatus: missing-stable-package
+    verifiedVersion: 1.0.0
+  - id: forge_backpack
+    name: "Forge Backpack"
+    slug: forge-backpack
+    category: "Forge"
+    directory: "[forge]"
+    repoUrl: https://github.com/Framework-Forge/forge-backpack
+    verifiedVersion: 1.0.6
+  - id: pr_scriptTest
+    name: "PR Script Test"
+    slug: pr_scriptTest
+    category: "Ferramentas"
+    directory: "[pierre]"
+    repoUrl: https://github.com/Pierremoraes-ofc/pr_scriptTest
+    verifiedVersion: 1.0.1
+  - id: pr_wep
+    name: "PR Weapons"
+    slug: pr-wep
+    category: "Apoiadores"
+    directory: "[pierre]"
+    repoUrl: https://github.com/Pierremoraes-ofc/pr-wep
+    verifiedVersion: 1.0.0
+    description: "Disponível para apoiadores com acesso ao repositório privado no GitHub."
+    packageStatus: private-release
+  - id: forge_police
+    name: "Forge Police"
+    slug: forge-police
+    category: "Apoiadores"
+    directory: "[forge]"
+    repoUrl: https://github.com/Framework-Forge/forge-police
+    verifiedVersion: 3.1.4
+    description: "Disponível para apoiadores com acesso ao repositório privado no GitHub."
+    packageStatus: private-release
