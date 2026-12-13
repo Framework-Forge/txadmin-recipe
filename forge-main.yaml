@@ -7732,6 +7732,21 @@ tasks:
                   WHERE mrc.reportid = NEW.reportid
               )
           WHERE reportid = NEW.reportid;
+
+      -- Forge Legacy: public demonstration property, without ownership or access records.
+
+      INSERT INTO `properties` (`street`, `region`, `for_sale`, `price`, `shell`, `door_data`, `garage_data`, `zone_data`, `category`)
+
+      SELECT 'South Boulevard Del Perro', 'Rockford Hills', 1, 50, 'Modern Hotel', '[{"exit":{"width":1.5,"x":4.9808931350708,"z":-0.81792068481445,"y":4.26196765899658,"shell":"Modern Hotel","h":-180.2097426429391},"z":37.82,"y":-324.92,"width":2.2,"x":-1095.47,"origin":{"x":-1068.1647838303334,"z":46.13306300841464,"y":-296.07421461129845,"radius":9.3494407277503,"h":353.4362593665719},"description":"","length":1.5,"locked":true,"h":178.74}]', '[]', '[]', 'house'
+
+      WHERE NOT EXISTS (
+
+        SELECT 1 FROM `properties` WHERE `street` <=> 'South Boulevard Del Perro' AND `region` <=> 'Rockford Hills'
+
+          AND `shell` = 'Modern Hotel' AND `door_data` <=> '[{"exit":{"width":1.5,"x":4.9808931350708,"z":-0.81792068481445,"y":4.26196765899658,"shell":"Modern Hotel","h":-180.2097426429391},"z":37.82,"y":-324.92,"width":2.2,"x":-1095.47,"origin":{"x":-1068.1647838303334,"z":46.13306300841464,"y":-296.07421461129845,"radius":9.3494407277503,"h":353.4362593665719},"description":"","length":1.5,"locked":true,"h":178.74}]' AND `zone_data` <=> '[]'
+
+      );
+
   - action: connect_database
   - action: query_database
     file: ./database.sql
@@ -8008,6 +8023,11 @@ tasks:
     file: ./forge_core.cfg
     data: |
       # Forge Core
+      # Discord Rich Presence do Forge Project.
+      setr forge:discordAppId "1553943531268079618"
+      # Opcional: chave da imagem cadastrada em Recursos de arte.
+      setr forge:discordLargeAsset ""
+
       # Liga ou desliga o sistema de pagamento do forge-core.
       set forge:paycheck:enabled true
 

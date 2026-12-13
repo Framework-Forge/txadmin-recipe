@@ -55,12 +55,12 @@ scripts:
       - academia
     repoUrl: https://github.com/Framework-Forge/forge-gym
     videoUrl: null
-    verifiedVersion: 1.0.3
+    verifiedVersion: 1.0.5
     directory: "[forge]"
     lockedRelease:
-      tag: 1.0.3
-      asset: forge-gym-1.0.3.zip
-      sha256: e349892bc6dd9a3f269fd81bcb250184544ffffc6b2a637ea610c3dd76020eb2
+      tag: 1.0.5
+      asset: forge-gym-1.0.5.zip
+      sha256: 0e40acd3016d2fb0d45d89b7d5e165e8e9ecbd2667c11b7c96045ae8dc7b270f
   - id: forge_fps
     name: Forge FPS
     slug: forge-fps

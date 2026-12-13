@@ -49,7 +49,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-chat."
     repoUrl: https://github.com/Framework-Forge/forge-chat
     version: latest
-    verifiedVersion: 1.4.5
+    verifiedVersion: 1.4.6
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -57,9 +57,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.4.5
-      asset: forge-chat-1.4.5.zip
-      sha256: 4e2ca0e7950e7186f51eeff928ac639f97079b76aa564bb4aa8948af75f47144
+      tag: 1.4.6
+      asset: forge-chat-1.4.6.zip
+      sha256: 0437cbeb1e98780a21a9b06c9ff32a9020bf5667da214403368bf7bdb74ca61f
   - id: forge_core
     name: forge-core
     slug: forge-core
@@ -68,7 +68,7 @@ scripts:
     description: Núcleo autoritativo da Forge Framework.
     repoUrl: https://github.com/Framework-Forge/forge-core
     version: latest
-    verifiedVersion: 1.1.7
+    verifiedVersion: 1.1.9
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -76,9 +76,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.1.7
-      asset: forge-core-1.1.7.zip
-      sha256: da6098534dac1caa3a688384690680b317ec58b0701c5ab144b877d089cbc26e
+      tag: 1.1.9
+      asset: forge-core-1.1.9.zip
+      sha256: a4c0df00a476169112960d517b874e5bd89577f004e985b63842859a62a39b97
   - id: forge_crafting
     name: forge-crafting
     slug: forge-crafting
@@ -125,7 +125,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-garage."
     repoUrl: https://github.com/Framework-Forge/forge-garage
     version: latest
-    verifiedVersion: 1.4.8
+    verifiedVersion: 1.4.9
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -133,9 +133,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.4.8
-      asset: forge-garage-1.4.8.zip
-      sha256: 78305052731d0abd00564862476fecd78db3d1b7a69f770ad575a3faa659ab89
+      tag: 1.4.9
+      asset: forge-garage-1.4.9.zip
+      sha256: e8a4cefbafd92a53c7ca921317fe71de858f55d58c39b68b6d4dc2b186f68153
   - id: forge_hud
     name: forge-hud
     slug: forge-hud
@@ -201,7 +201,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-pause."
     repoUrl: https://github.com/Framework-Forge/forge-pause
     version: latest
-    verifiedVersion: 0.1.3
+    verifiedVersion: 0.1.5
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -209,9 +209,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 0.1.3
-      asset: forge-pause-0.1.3.zip
-      sha256: b4ce4f24e64aad6626d45eca54b787814ac7123c541fc3d4c6b6fde6105a8dde
+      tag: 0.1.5
+      asset: forge-pause-0.1.5.zip
+      sha256: 139194ebb04bc4f908d75db4a50dbcf46ffb32026515bba626d296a671605014
   - id: forge_radialmenu
     name: forge-radialmenu
     slug: forge-radialmenu
@@ -277,7 +277,7 @@ scripts:
     description: Integrações e compatibilidade pública da Forge Framework.
     repoUrl: https://github.com/Pierremoraes-ofc/pr_bridge
     version: latest
-    verifiedVersion: 1.4.15
+    verifiedVersion: 1.4.16
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -285,9 +285,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.4.15
-      asset: pr_bridge-1.4.15.zip
-      sha256: 7209ab2d3d5b5a3919be3ec776ef3b4bcad7775757e82e6c95f82d0670bac2ca
+      tag: 1.4.16
+      asset: pr_bridge-1.4.16.zip
+      sha256: 848a30fd2fa29b07f2e006638bf9bad3a1858c9e84770f419ba11030c29d94eb
   - id: forge_boss
     name: Forge Boss
     slug: forge-boss
@@ -334,7 +334,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: space_spawn."
     repoUrl: https://github.com/Framework-Forge/space_spawn
     version: latest
-    verifiedVersion: 1.0.3
+    verifiedVersion: 1.0.5
     releasePolicy: latest-stable
     default: true
     isCore: true
@@ -342,9 +342,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.0.3
-      asset: space_spawn-1.0.3.zip
-      sha256: 1249bdfae041b7a30b5e77d8e58a10db9687d443de6968bcc744aa5dd8810f75
+      tag: 1.0.5
+      asset: space_spawn-1.0.5.zip
+      sha256: de9206d250e2519746aa4ea647169f59397bf026d2dc62c432eccc6d695205aa
   - id: forge_housing
     name: forge-housing
     slug: forge-housing
@@ -505,7 +505,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: ox_inventory."
     repoUrl: https://github.com/Framework-Forge/ox_inventory
     version: latest
-    verifiedVersion: 2.47.11
+    verifiedVersion: 2.47.13
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -513,9 +513,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 2.47.11
-      asset: ox_inventory-2.47.11.zip
-      sha256: a2d4a18ca3a24a7410cb826f07851c01e8033a4c5ffb6022e594cc65b20a1d89
+      tag: 2.47.13
+      asset: ox_inventory-2.47.13.zip
+      sha256: 23dfee61649c3bc90bb1233f7face83532ece5b8fb4a5981ceecba51be692931
   - id: oxmysql
     name: oxmysql
     slug: oxmysql
@@ -653,7 +653,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: Renewed-Weathersync."
     repoUrl: https://github.com/Framework-Forge/Renewed-Weathersync
     version: latest
-    verifiedVersion: 3.0.3
+    verifiedVersion: 3.0.4
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -661,9 +661,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 3.0.3
-      asset: Renewed-Weathersync-3.0.3.zip
-      sha256: cc9daf302c567712e311be6c80eae61201a9585a532bf298fc0e626d77dbb27e
+      tag: 3.0.4
+      asset: Renewed-Weathersync-3.0.4.zip
+      sha256: f06aa97ee65e36421adc5e252e1b5ecd26fa03bc624ba867e4af5beb87a6f258
   - id: screencapture
     name: screencapture
     slug: screencapture
@@ -710,7 +710,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: Syn_Sit."
     repoUrl: https://github.com/Framework-Forge/Syn_Sit
     version: latest
-    verifiedVersion: 1.0.6
+    verifiedVersion: 1.0.8
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -718,9 +718,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.0.6
-      asset: Syn_Sit-1.0.6.zip
-      sha256: 0f53f84c1bc9e3377bc0d9fb2d5873e9441baf2413432281e173c47ad11c67b2
+      tag: 1.0.8
+      asset: Syn_Sit-1.0.8.zip
+      sha256: 2d56de98b5aa4adb0de7f95e702e8011715ad3af1993b876ef96321d89b9e12e
   - id: xt_prison
     name: xt-prison
     slug: xt-prison
@@ -729,7 +729,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: xt-prison."
     repoUrl: https://github.com/Framework-Forge/xt-prison
     version: latest
-    verifiedVersion: 1.4.11
+    verifiedVersion: 1.4.13
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -737,9 +737,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.4.11
-      asset: xt-prison-1.4.11.zip
-      sha256: 03f8e52c227baa18498b88e2186f594b2fa007b979b7fbee49588bd4ba8f08a2
+      tag: 1.4.13
+      asset: xt-prison-1.4.13.zip
+      sha256: 3547214b880db0b64fb7af3a905a72974fd52556b3cf5ba738fafd105813cf99
   - id: cdn_fuel
     name: cdn-fuel
     slug: cdn-fuel
