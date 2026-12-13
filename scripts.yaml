@@ -112,21 +112,6 @@ scripts:
     tags:
       - forge
       - padrão
-  - id: forge_fps
-    name: forge-fps
-    slug: forge-fps
-    category: Forge
-    directory: "[forge]"
-    description: "Recurso padrão da Forge Framework: forge-fps."
-    repoUrl: https://github.com/Framework-Forge/forge-fps
-    version: latest
-    verifiedVersion: v1.3.3
-    releasePolicy: latest-stable
-    default: true
-    isCore: false
-    tags:
-      - forge
-      - padrão
   - id: forge_garage
     name: forge-garage
     slug: forge-garage
@@ -136,21 +121,6 @@ scripts:
     repoUrl: https://github.com/Framework-Forge/forge-garage
     version: latest
     verifiedVersion: v1.4.7
-    releasePolicy: latest-stable
-    default: true
-    isCore: false
-    tags:
-      - forge
-      - padrão
-  - id: forge_gym
-    name: forge-gym
-    slug: forge-gym
-    category: Forge
-    directory: "[forge]"
-    description: "Recurso padrão da Forge Framework: forge-gym."
-    repoUrl: https://github.com/Framework-Forge/forge-gym
-    version: latest
-    verifiedVersion: v1.0.2
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -232,21 +202,6 @@ scripts:
     tags:
       - forge
       - padrão
-  - id: forge_rental
-    name: forge-rental
-    slug: forge-rental
-    category: Forge
-    directory: "[forge]"
-    description: "Recurso padrão da Forge Framework: forge-rental."
-    repoUrl: https://github.com/Framework-Forge/forge-rental
-    version: latest
-    verifiedVersion: v0.1.2
-    releasePolicy: latest-stable
-    default: true
-    isCore: false
-    tags:
-      - forge
-      - padrão
   - id: forge_siren
     name: forge-siren
     slug: forge-siren
@@ -296,6 +251,21 @@ scripts:
       tag: v1.4.10
       asset: pr_bridge-1.4.10.zip
       sha256: 5999aade68ee1312fed3d142cd105caab2a0f62a28e42984ec929b21d0c98fcb
+  - id: forge_boss
+    name: Forge Boss
+    slug: forge-boss
+    category: Administração
+    directory: "[pierre]"
+    description: Painel de administração e gerenciamento de recursos da Forge.
+    repoUrl: https://github.com/Framework-Forge/forge-boss
+    version: latest
+    releasePolicy: latest-stable
+    packageStatus: missing-stable-package
+    default: true
+    isCore: false
+    tags:
+      - forge
+      - padrão
   - id: pr_animateConfig
     name: pr_animateConfig
     slug: pr_animateConfig
@@ -546,21 +516,6 @@ scripts:
     repoUrl: https://github.com/Pierremoraes-ofc/pr_3dsound
     version: latest
     verifiedVersion: v4.0.2
-    releasePolicy: latest-stable
-    default: true
-    isCore: false
-    tags:
-      - forge
-      - padrão
-  - id: pr_elevator
-    name: pr_elevator
-    slug: pr_elevator
-    category: Complementos
-    directory: "[standalone]"
-    description: "Recurso padrão da Forge Framework: pr_elevator."
-    repoUrl: https://github.com/Pierremoraes-ofc/pr_elevator
-    version: latest
-    verifiedVersion: v1.1.4
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -875,3 +830,13 @@ scripts:
     tags:
       - forge
       - padrão
+recipeResources:
+  - slug: mapmanager
+    directory: "[cfx-default]/[managers]"
+    source: official-cfx-recipe
+  - slug: spawnmanager
+    directory: "[cfx-default]/[managers]"
+    source: official-cfx-recipe
+  - slug: baseevents
+    directory: "[cfx-default]/[system]"
+    source: official-cfx-recipe

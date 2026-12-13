@@ -1,7 +1,7 @@
-# Catálogo da Loja. As receitas de instalação permanecem em scripts.yaml.
+# Catálogo de scripts instalados sob demanda pela Loja.
 schemaVersion: 1
 name: Forge Project — loja
-description: Scripts públicos da Framework Forge.
+description: Scripts opcionais da Forge disponíveis pela Loja do Hub.
 releasePolicy: latest-stable-assets
 defaultInstall: false
 installRoot: resources
@@ -15,323 +15,67 @@ allowedDirectories:
   - "[voice]"
   - "[props-and-peds]"
 scripts:
-  - id: "forge_appearance"
-    name: "Forge Appearance"
-    slug: "forge-appearance"
-    author: "snakewiz & iLLeniumStudios"
-    description: "Personalização de personagens, roupas e aparência no FiveM."
-    category: "Personagem"
-    tags: ["fivem","roupas"]
-    repoUrl: "https://github.com/Framework-Forge/forge-appearance"
-    videoUrl: "https://www.youtube.com/watch?v=3ZJGVqRxnnM"
-    verifiedVersion: "v5.7.2"
-  - id: "forge_backpack"
-    name: "Forge Backpack"
-    slug: "forge-backpack"
-    author: "forge Devs - Pierre Moraes"
-    description: "Sistema de mochilas integrado ao inventário da Forge."
-    category: "Inventário"
-    tags: ["fivem","mochilas"]
-    repoUrl: "https://github.com/Framework-Forge/forge-backpack"
+  - id: forge_product
+    name: Forge Product
+    slug: forge-product
+    category: Forge
+    repoUrl: https://github.com/Framework-Forge/forge-product
+    directory: "[forge]"
+    packageStatus: missing-stable-package
+  - id: forge_rental
+    name: Forge Rental
+    slug: forge-rental
+    author: Forge - PierreMoraes
+    description: Sistema de aluguel de veículos com pontos configuráveis.
+    category: Veículos
+    tags:
+      - fivem
+      - aluguel
+    repoUrl: https://github.com/Framework-Forge/forge-rental
     videoUrl: null
-    verifiedVersion: "v1.0.5"
-  - id: "forge_chat"
-    name: "Forge Chat"
-    slug: "forge-chat"
-    author: "Mystic & Rainfalls / layout update"
-    description: "Chat personalizável com emojis, GIFs e stickers administráveis."
-    category: "Interface"
-    tags: ["fivem","chat"]
-    repoUrl: "https://github.com/Framework-Forge/forge-chat"
+    verifiedVersion: v0.1.2
+    directory: "[forge]"
+  - id: forge_gym
+    name: Forge Gym
+    slug: forge-gym
+    author: Forge - PierreMoraes
+    description: Academia com exercícios, estações interativas e progressão.
+    category: Personagem
+    tags:
+      - fivem
+      - academia
+    repoUrl: https://github.com/Framework-Forge/forge-gym
     videoUrl: null
-    verifiedVersion: "v1.4.2"
-  - id: "forge_core"
-    name: "Forge Core"
-    slug: "forge-core"
-    author: "Forge Devs - PierreMoraes"
-    description: "Núcleo da Forge Framework para personagens, sistemas de jogo e integrações."
-    category: "Framework"
-    tags: ["fivem","core"]
-    repoUrl: "https://github.com/Framework-Forge/forge-core"
-    videoUrl: null
-    verifiedVersion: "v1.1.4"
-  - id: "forge_crafting"
-    name: "Forge Crafting"
-    slug: "forge-crafting"
-    author: "Forge-Core"
-    description: "Receitas, bancadas de fabricação e progressão de crafting."
-    category: "Inventário"
-    tags: ["fivem","crafting"]
-    repoUrl: "https://github.com/Framework-Forge/forge-crafting"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_dk"
-    name: "Forge DK"
-    slug: "forge-dk"
-    author: "Forge — original assets by Byte Labs"
-    description: "Documentos e serviços ao cidadão, com configuração de NPCs."
-    category: "Personagem"
-    tags: ["fivem","documentos"]
-    repoUrl: "https://github.com/Framework-Forge/forge-dk"
-    videoUrl: null
-    verifiedVersion: "v2.0.2"
-  - id: "forge_fps"
-    name: "Forge FPS"
-    slug: "forge-fps"
+    verifiedVersion: v1.0.2
+    directory: "[forge]"
+  - id: forge_fps
+    name: Forge FPS
+    slug: forge-fps
     author: "Forge Project - by: PierreMoraes"
-    description: "Medição de desempenho local e ajustes gráficos no FiveM."
-    category: "Ferramentas"
-    tags: ["fivem","desempenho"]
-    repoUrl: "https://github.com/Framework-Forge/forge-fps"
+    description: Medição de desempenho local e ajustes gráficos no FiveM.
+    category: Ferramentas
+    tags:
+      - fivem
+      - desempenho
+    repoUrl: https://github.com/Framework-Forge/forge-fps
     videoUrl: null
-    verifiedVersion: "v1.3.3"
-  - id: "forge_garage"
-    name: "Forge Garage"
-    slug: "forge-garage"
-    author: "Reyghita Hafizh Firmanda"
-    description: "Gerencia garagens, armazenamento e retirada de veículos."
-    category: "Veículos"
-    tags: ["fivem","garagem"]
-    repoUrl: "https://github.com/Framework-Forge/forge-garage"
-    videoUrl: null
-    verifiedVersion: "v1.4.7"
-  - id: "forge_gym"
-    name: "Forge Gym"
-    slug: "forge-gym"
-    author: "Forge - PierreMoraes"
-    description: "Academia com exercícios, estações interativas e progressão."
-    category: "Personagem"
-    tags: ["fivem","academia"]
-    repoUrl: "https://github.com/Framework-Forge/forge-gym"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_housing"
-    name: "Forge Housing"
-    slug: "forge-housing"
-    author: "Xirvin#0985 and Project Sloth"
-    description: "Sistema de imóveis, interiores e gestão de propriedades."
-    category: "Moradia"
-    tags: ["fivem","imóveis"]
-    repoUrl: "https://github.com/Framework-Forge/forge-housing"
-    videoUrl: null
-    verifiedVersion: "v2.0.10"
-  - id: "forge_hud"
-    name: "Forge HUD"
-    slug: "forge-hud"
-    author: "Forge - PierreMoraes"
-    description: "HUD com informações do personagem e indicadores de veículos."
-    category: "Interface"
-    tags: ["fivem","hud"]
-    repoUrl: "https://github.com/Framework-Forge/forge-hud"
-    videoUrl: null
-    verifiedVersion: "v2.2.2"
-  - id: "forge_jobcenter"
-    name: "Forge Jobcenter"
-    slug: "forge-jobcenter"
-    author: "Framework Forge"
-    description: "Central de empregos e contatos com editor administrativo."
-    category: "Personagem"
-    tags: ["fivem","empregos"]
-    repoUrl: "https://github.com/Framework-Forge/forge-jobcenter"
-    videoUrl: null
-    verifiedVersion: "v1.2.2"
-  - id: "forge_loadscreen"
-    name: "Forge Loadscreen"
-    slug: "forge-loadscreen"
-    author: "forge devs - Spacer dev / PierreMoraes"
-    description: "Tela de carregamento configurável para servidores Forge."
-    category: "Interface"
-    tags: ["fivem","loadscreen"]
-    repoUrl: "https://github.com/Framework-Forge/forge-loadscreen"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_management"
-    name: "Forge Management"
-    slug: "forge-management"
-    author: "forge Devs - PierreMoraes"
-    description: "Painel NUI para gerenciamento de plugins dos recursos Forge."
-    category: "Ferramentas"
-    tags: ["fivem","administração"]
-    repoUrl: "https://github.com/Framework-Forge/forge-management"
-    videoUrl: null
-    version: "1.3.0"
-  - id: "forge_npwd"
-    name: "Forge NPWD"
-    slug: "forge-npwd"
-    author: "Equipe NPWD / Framework Forge"
-    description: "Telefone persistente com suporte a múltiplos aparelhos no Forge Core."
-    category: "Telefone"
-    tags: ["fivem","npwd"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd"
-    videoUrl: "https://www.youtube.com/watch?v=Yh8gT8wuywU"
-    verifiedVersion: "v3.15.3"
-  - id: "forge_npwd_appexemple"
-    name: "Forge NPWD App Example"
-    slug: "forge-npwd-appexemple"
-    author: "Framework Forge"
-    description: "Exemplo reutilizável de aplicativo externo e widget para Forge NPWD."
-    category: "Telefone"
-    tags: ["fivem","desenvolvimento"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-appexemple"
-    videoUrl: null
-    version: "1.0.0"
-  - id: "forge_npwd_banking"
-    name: "Forge NPWD Banking"
-    slug: "forge-npwd-banking"
-    author: "ForgeBox - PierreMoraes"
-    description: "Aplicativo do Renewed Banking para o Forge NPWD."
-    category: "Telefone"
-    tags: ["fivem","banco"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-banking"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_npwd_garage"
-    name: "Forge NPWD Garage"
-    slug: "forge-npwd-garage"
-    author: "ForgeBox - PierreMoraes"
-    description: "Aplicativo de garagem e notificações de veículos para o Forge NPWD."
-    category: "Telefone"
-    tags: ["fivem","garagem"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-garage"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_npwd_housing"
-    name: "Forge NPWD Housing"
-    slug: "forge-npwd-housing"
-    author: "ForgeBox"
-    description: "Aplicativo de propriedades integrado ao Forge Housing."
-    category: "Telefone"
-    tags: ["fivem","moradia"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-housing"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_npwd_mail"
-    name: "Forge NPWD Mail"
-    slug: "forge-npwd-mail"
-    author: "PierreMoraes"
-    description: "Aplicativo de e-mail integrado ao Forge NPWD pelo PR Bridge."
-    category: "Telefone"
-    tags: ["fivem","e-mail"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-mail"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_npwd_management"
-    name: "Forge NPWD Management"
-    slug: "forge-npwd-management"
-    author: "ForgeBox - PierreMoraes"
-    description: "Aplicativo de chefia e gerenciamento para o Forge NPWD."
-    category: "Telefone"
-    tags: ["fivem","chefia"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-management"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_npwd_shop"
-    name: "Forge NPWD Shop"
-    slug: "forge-npwd-shop"
-    author: "Forge Devs"
-    description: "Loja e central de recuperação de aparelhos do Forge NPWD."
-    category: "Telefone"
-    tags: ["fivem","loja"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-shop"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_npwd_weather"
-    name: "Forge NPWD Weather"
-    slug: "forge-npwd-weather"
-    author: "ForgeBox - PierreMoraes"
-    description: "Aplicativo de previsão do tempo para o Forge NPWD."
-    category: "Telefone"
-    tags: ["fivem","clima"]
-    repoUrl: "https://github.com/Framework-Forge/forge-npwd-weather"
-    videoUrl: null
-    verifiedVersion: "v2.0.2"
-  - id: "forge_pack_clothing"
-    name: "Forge Pack Clothing"
-    slug: "forge-pack-clothing"
-    author: "Pierre Moraes"
-    description: "Pacote de roupas e acessórios de mochila para personagens."
-    category: "Personagem"
-    tags: ["fivem","roupas"]
-    repoUrl: "https://github.com/Framework-Forge/forge-pack-clothing"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_pause"
-    name: "Forge Pause"
-    slug: "forge-pause"
-    author: "Forge"
-    description: "Menu de pausa integrado ao PR Bridge."
-    category: "Interface"
-    tags: ["fivem","menu de pausa"]
-    repoUrl: "https://github.com/Framework-Forge/forge-pause"
-    videoUrl: "https://www.youtube.com/watch?v=aQFdtE496HY"
-    verifiedVersion: "v0.1.2"
-  - id: "forge_radialmenu"
-    name: "Forge Radialmenu"
-    slug: "forge-radialmenu"
-    author: "Qbox Project / Framework Forge"
-    description: "Menu radial para atalhos e ações do personagem."
-    category: "Interface"
-    tags: ["fivem","menu radial"]
-    repoUrl: "https://github.com/Framework-Forge/forge-radialmenu"
-    videoUrl: null
-    verifiedVersion: "v0.1.2"
-  - id: "forge_realtor"
-    name: "Forge Realtor"
-    slug: "forge-realtor"
-    author: "Xirvin & Project Sloth"
-    description: "Gerenciamento imobiliário integrado ao Forge Housing."
-    category: "Moradia"
-    tags: ["fivem","corretora"]
-    repoUrl: "https://github.com/Framework-Forge/forge-realtor"
-    videoUrl: null
-    verifiedVersion: "v2.0.3"
-  - id: "forge_rental"
-    name: "Forge Rental"
-    slug: "forge-rental"
-    author: "Forge - PierreMoraes"
-    description: "Sistema de aluguel de veículos com pontos configuráveis."
-    category: "Veículos"
-    tags: ["fivem","aluguel"]
-    repoUrl: "https://github.com/Framework-Forge/forge-rental"
-    videoUrl: null
-    verifiedVersion: "v0.1.2"
-  - id: "forge_siren"
-    name: "Forge Siren"
-    slug: "forge-siren"
-    author: "Forge // AvarianKnight // FjamZoo"
-    description: "Controle de sirenes de veículos de emergência integrado ao PR Bridge."
-    category: "Veículos"
-    tags: ["fivem","emergência"]
-    repoUrl: "https://github.com/Framework-Forge/forge-siren"
-    videoUrl: null
-    verifiedVersion: "v2.0.2"
-  - id: "forge_smallresources"
-    name: "Forge Smallresources"
-    slug: "forge-smallresources"
-    author: "Forge Core"
-    description: "Coleção modular de utilitários e ajustes para o servidor Forge."
-    category: "Framework"
-    tags: ["fivem","utilitários"]
-    repoUrl: "https://github.com/Framework-Forge/forge-smallresources"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
-  - id: "forge_weapons"
-    name: "Forge Weapons"
-    slug: "forge-weapons"
-    author: "PierreMoraes"
-    description: "Script que permite arremessar armas no FiveM."
-    category: "Personagem"
-    tags: ["fivem","armas"]
-    repoUrl: "https://github.com/Framework-Forge/forge-weapons"
-    videoUrl: "https://www.youtube.com/watch?v=VTTCEAAXg4o"
-    version: "1.1.1"
-  - id: "space_spawn"
-    name: "Space_spawn"
-    slug: "space_spawn"
-    author: "forge devs - Spacer dev"
-    description: "Seleção de ponto de entrada do personagem em uma interface NUI."
-    category: "Personagem"
-    tags: ["fivem","spawn"]
-    repoUrl: "https://github.com/Framework-Forge/space_spawn"
-    videoUrl: null
-    verifiedVersion: "v1.0.2"
+    verifiedVersion: v1.3.3
+    directory: "[forge]"
+  - id: pr_elevator
+    name: pr_elevator
+    slug: pr_elevator
+    category: Complementos
+    description: "Recurso padrão da Forge Framework: pr_elevator."
+    repoUrl: https://github.com/Pierremoraes-ofc/pr_elevator
+    verifiedVersion: v1.1.4
+    tags:
+      - forge
+      - padrão
+    directory: "[standalone]"
+  - id: forge_sk8
+    name: Forge SK8
+    slug: forge-sk8
+    category: Forge
+    repoUrl: https://github.com/Framework-Forge/forge-sk8
+    directory: "[forge]"
+    packageStatus: missing-stable-package

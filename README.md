@@ -1,8 +1,8 @@
 # Forge Project — receitas do Hub
 
 - `forge-main.yaml`: configura a base e inclui o SQL padrão e os CFGs. Os arquivos em `files/` são as fontes legíveis desses conteúdos.
-- `scripts.yaml`: catálogo de 56 recursos. A Completa instala todos. A Custom mantém os obrigatórios e instala os opcionais selecionados e suas dependências. O Hub 1.1.3 fixa tag e SHA-256 dos recursos acoplados ao boot. O oxmysql oficial e os demais recursos usam a última release estável.
-- `story.yaml`: catálogo separado da loja. Está vazio por solicitação do proprietário; seus itens não entram automaticamente na instalação padrão.
+- `scripts.yaml`: catálogo de 53 scripts padrão, com 3 recursos CFX em `recipeResources`. O Forge Boss faz parte da seleção padrão e ainda precisa de uma release estável com ZIP público. A instalação Completa exige esse pacote. A Custom mantém os obrigatórios e instala os opcionais selecionados e suas dependências. O Hub 1.1.3 fixa tag e SHA-256 dos recursos acoplados ao boot. O oxmysql oficial e os demais recursos usam a última release estável.
+- `story.yaml`: catálogo separado da loja. Contém os seis scripts opcionais da Loja. Os itens não entram na instalação padrão.
 - `forge-main-example.yaml` no Hub acompanha o conteúdo da receita atual; não deve manter dependências antigas.
 - `releases.lock.json`: registro das publicações conferidas, para revisão e geração dos catálogos.
 
@@ -17,7 +17,7 @@ Para gerar e conferir as cópias, execute a partir do código do Hub (Forge-Inst
     node scripts/build-forge-recipes.mjs
     node scripts/validate-forge-recipes.mjs
 
-A página Loja consulta `story.yaml` diretamente no GitHub. Em `scripts`, inclua `id` único, `name`, `slug` e `repoUrl` do GitHub por recurso. A ficha também exibe `description`, `category`, `author`, `verifiedVersion` (ou `version`), `directory` e `tags` quando declarados. Revise a compatibilidade e a release antes de cadastrar o item.
+A Loja consulta `story.yaml` e também pode exibir recursos padrão de `scripts.yaml` para gerenciar suas versões. Em `scripts`, inclua `id` único, `name`, `slug` e `repoUrl` do GitHub por recurso. A ficha também exibe `description`, `category`, `author`, `verifiedVersion` (ou `version`), `directory` e `tags` quando declarados. Revise a compatibilidade e a release antes de cadastrar o item.
 
 O Hub lê `forge-main.yaml` e `scripts.yaml` do repositório oficial no GitHub. Atualizar o clone local não publica esses arquivos: revisar e publicar as alterações em `Framework-Forge/txadmin-recipe` antes do teste de download pelo aplicativo. As cópias em `public/recipes/` acompanham a distribuição e a documentação; não são um desvio silencioso para arquivos locais quando o GitHub falha.
 
