@@ -25,18 +25,18 @@
       "slug": "forge-chat",
       "repoUrl": "https://github.com/Framework-Forge/forge-chat",
       "directory": "[forge]",
-      "verifiedVersion": "1.4.4",
-      "asset": "forge-chat-1.4.4.zip",
-      "sha256": "3477e4b029d252450fbdf544fa8e9a3686ff5639fba2d8e18f7a019b33ea1365"
+      "verifiedVersion": "1.4.5",
+      "asset": "forge-chat-1.4.5.zip",
+      "sha256": "4e2ca0e7950e7186f51eeff928ac639f97079b76aa564bb4aa8948af75f47144"
     },
     {
       "id": "forge_core",
       "slug": "forge-core",
       "repoUrl": "https://github.com/Framework-Forge/forge-core",
       "directory": "[forge]",
-      "verifiedVersion": "1.1.6",
-      "asset": "forge-core-1.1.6.zip",
-      "sha256": "039d727552c1007760adfdeac5ac99e87d015938086374265f820f12489cb0c5"
+      "verifiedVersion": "1.1.7",
+      "asset": "forge-core-1.1.7.zip",
+      "sha256": "da6098534dac1caa3a688384690680b317ec58b0701c5ab144b877d089cbc26e"
     },
     {
       "id": "forge_crafting",
@@ -133,9 +133,9 @@
       "slug": "pr_bridge",
       "repoUrl": "https://github.com/Pierremoraes-ofc/pr_bridge",
       "directory": "[forge]",
-      "verifiedVersion": "1.4.14",
-      "asset": "pr_bridge-1.4.14.zip",
-      "sha256": "8ec7ccd170725da888a6235a06aa9ddbeb6b53040af5d9009f60804a260f763d"
+      "verifiedVersion": "1.4.15",
+      "asset": "pr_bridge-1.4.15.zip",
+      "sha256": "7209ab2d3d5b5a3919be3ec776ef3b4bcad7775757e82e6c95f82d0670bac2ca"
     },
     {
       "id": "forge_boss",
