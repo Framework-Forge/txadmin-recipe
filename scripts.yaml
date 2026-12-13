@@ -37,6 +37,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-pack-clothing-1.0.3.zip
+      sha256: f1f3b2212d02f963de0e2c14c137d487d6a093efea74fbe357baefb4b8580986
   - id: forge_chat
     name: forge-chat
     slug: forge-chat
@@ -52,6 +56,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.4.4
+      asset: forge-chat-1.4.4.zip
+      sha256: 3477e4b029d252450fbdf544fa8e9a3686ff5639fba2d8e18f7a019b33ea1365
   - id: forge_core
     name: forge-core
     slug: forge-core
@@ -86,6 +94,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-crafting-1.0.3.zip
+      sha256: 2e90b936e4f439a47729388a318c2dbbe283e715b4f7da1f34589d92b8d9f4f1
   - id: forge_dk
     name: forge-dk
     slug: forge-dk
@@ -101,6 +113,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.0.3
+      asset: forge-dk-2.0.3.zip
+      sha256: d08149dd58851bae25b38feb1a7ccb82e7030176fb1469a184e3eb8c137e6234
   - id: forge_garage
     name: forge-garage
     slug: forge-garage
@@ -116,6 +132,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.4.8
+      asset: forge-garage-1.4.8.zip
+      sha256: 78305052731d0abd00564862476fecd78db3d1b7a69f770ad575a3faa659ab89
   - id: forge_hud
     name: forge-hud
     slug: forge-hud
@@ -131,6 +151,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.2.3
+      asset: forge-hud-2.2.3.zip
+      sha256: 36fcf7e8d633cef3fbabc02be4ce8bccd725d8294ad3657da605c21e990b2cec
   - id: forge_jobcenter
     name: forge-jobcenter
     slug: forge-jobcenter
@@ -146,6 +170,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.2.3
+      asset: forge-jobcenter-1.2.3.zip
+      sha256: 079aaf4da545a514ca7f83a8e8d82c68d9fad231dbbdd359b28978c0636c70e7
   - id: forge_loadscreen
     name: forge-loadscreen
     slug: forge-loadscreen
@@ -161,6 +189,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-loadscreen-1.0.3.zip
+      sha256: 657806dc2ac8742b230c94c1fe14e25eb036aa172bef2f8566636ea4f0d6b86b
   - id: forge_pause
     name: forge-pause
     slug: forge-pause
@@ -176,6 +208,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 0.1.3
+      asset: forge-pause-0.1.3.zip
+      sha256: b4ce4f24e64aad6626d45eca54b787814ac7123c541fc3d4c6b6fde6105a8dde
   - id: forge_radialmenu
     name: forge-radialmenu
     slug: forge-radialmenu
@@ -191,6 +227,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 0.1.3
+      asset: forge-radialmenu-0.1.3.zip
+      sha256: 836ae7e6fa244a3851b597d4a921e25d3c56ed910aa8dfffc8052bafa58ff928
   - id: forge_siren
     name: forge-siren
     slug: forge-siren
@@ -206,6 +246,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.0.3
+      asset: forge-siren-2.0.3.zip
+      sha256: ecded4f84451d5b1f4310b8aecd8f6a098d59d201004e0cb030afb4e9aa9ab06
   - id: forge_smallresources
     name: forge-smallresources
     slug: forge-smallresources
@@ -221,6 +265,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-smallresources-1.0.3.zip
+      sha256: 37704cb02b19dea7eef63766bff90e7a12ea72616a88bc68703812a7df5db8bf
   - id: pr_bridge
     name: pr_bridge
     slug: pr_bridge
@@ -255,6 +303,10 @@ scripts:
       - forge
       - padrão
     verifiedVersion: 0.6.1
+    lockedRelease:
+      tag: 0.6.1
+      asset: forge-boss-0.6.1.zip
+      sha256: 7858e3b29224594deece4d2e05514e89dd15e33e8cd8cc32cdf4e9cebf32fb91
   - id: pr_animateConfig
     name: pr_animateConfig
     slug: pr_animateConfig
@@ -270,6 +322,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.2.8
+      asset: pr_animateConfig-1.2.8.zip
+      sha256: fe13bd01fec15eff6ae304d78a5e1ef153d9c3feda6489b12c218e4514941352
   - id: space_spawn
     name: space_spawn
     slug: space_spawn
@@ -285,6 +341,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: space_spawn-1.0.3.zip
+      sha256: 1249bdfae041b7a30b5e77d8e58a10db9687d443de6968bcc744aa5dd8810f75
   - id: forge_housing
     name: forge-housing
     slug: forge-housing
@@ -338,6 +398,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.6.3
+      asset: bob74_ipl-2.6.3.zip
+      sha256: a532c772e96950b8f89f72f071055e9212964e53e5f1ea84244ad75bf1a54e2a
   - id: driver_license
     name: driver_license
     slug: driver_license
@@ -353,6 +417,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.1.3
+      asset: driver_license-1.1.3.zip
+      sha256: f95283287ce77df73527b2d1aee7502c4db9e4f187064d3c7dde829723819d76
   - id: paletopd
     name: paletopd
     slug: paletopd
@@ -368,6 +436,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: paletopd-1.0.3.zip
+      sha256: 762501427f994915ec88c9d2273233f82984d6dbec6a8275fbd9db246b1693dd
   - id: patoche_paleto_airport
     name: patoche_paleto_airport
     slug: patoche_paleto_airport
@@ -383,6 +455,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: patoche_paleto_airport-1.0.3.zip
+      sha256: d732b7f77b75c6e1d6618b5dd9d81c6404fd20a8ec597f86b3a7ef5a8d426b29
   - id: prision_bolingbroke
     name: prision_bolingbroke
     slug: prision_bolingbroke
@@ -398,6 +474,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: prision_bolingbroke-1.0.3.zip
+      sha256: b33b9a06dbbb05e51efc786194863d3b192fc3e63ff77c1d41073b944f6a7ed6
   - id: ox_doorlock
     name: ox_doorlock
     slug: ox_doorlock
@@ -466,6 +546,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: ped_model-1.0.3.zip
+      sha256: f597a6640e358c718409cc428f92935747fd824bad6562fd032b220ee5717e03
   - id: props
     name: props
     slug: props
@@ -481,6 +565,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: props-1.0.3.zip
+      sha256: ebf262f04d7815c54c86c368e48858e41c7358f369d68acc4b50170169fe8165
   - id: glitch_minigames
     name: glitch-minigames
     slug: glitch-minigames
@@ -496,6 +584,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.2.3
+      asset: glitch-minigames-2.2.3.zip
+      sha256: d81479545eeaed0ec888e95f8a7c460b373d4a2d4c18f9e53b87feaf265b8b65
   - id: pr_3dsound
     name: pr_3dsound
     slug: pr_3dsound
@@ -511,6 +603,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 4.0.3
+      asset: pr_3dsound-4.0.3.zip
+      sha256: 9e9546c819bd00c6911c26e485d2e5682a8183ca76f0ebde0aca0e0d274e49de
   - id: ps_dispatch
     name: ps-dispatch
     slug: ps-dispatch
@@ -526,6 +622,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 3.0.3
+      asset: ps-dispatch-3.0.3.zip
+      sha256: ac3afd0cd8a23f840bf782770c1a16f57d90cf75e9b2e63cb136d9f6f402769c
   - id: Renewed_Banking
     name: Renewed-Banking
     slug: Renewed-Banking
@@ -560,6 +660,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 3.0.3
+      asset: Renewed-Weathersync-3.0.3.zip
+      sha256: cc9daf302c567712e311be6c80eae61201a9585a532bf298fc0e626d77dbb27e
   - id: screencapture
     name: screencapture
     slug: screencapture
@@ -575,6 +679,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: v0.13.2
+      asset: screencapture-0.13.2.zip
+      sha256: 1599f6d447f7a685d01c972a5d670aecf99b93e5aaf35fd2132d49c37dcb5393
   - id: scully_emotemenu
     name: scully_emotemenu
     slug: scully_emotemenu
@@ -590,6 +698,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.0.12
+      asset: scully_emotemenu-2.0.12.zip
+      sha256: 088c123cbad6fd2922fc65d8a64863d755c4b6aa4493a3cd9a0824b873b30a88
   - id: Syn_Sit
     name: Syn_Sit
     slug: Syn_Sit
@@ -605,6 +717,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.6
+      asset: Syn_Sit-1.0.6.zip
+      sha256: 0f53f84c1bc9e3377bc0d9fb2d5873e9441baf2413432281e173c47ad11c67b2
   - id: xt_prison
     name: xt-prison
     slug: xt-prison
@@ -620,6 +736,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.4.11
+      asset: xt-prison-1.4.11.zip
+      sha256: 03f8e52c227baa18498b88e2186f594b2fa007b979b7fbee49588bd4ba8f08a2
   - id: cdn_fuel
     name: cdn-fuel
     slug: cdn-fuel
@@ -635,6 +755,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.2.3
+      asset: cdn-fuel-2.2.3.zip
+      sha256: 9da24dc74edfc509bb25e96ea9de8177a9a3e858361c5f32ebb94e4702d662b6
   - id: pr_carkeys
     name: pr_carkeys
     slug: pr_carkeys
@@ -669,6 +793,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.3.5
+      asset: pr_mileage-2.3.5.zip
+      sha256: 38b5fa81f22b27b4d59c24d29beb4d3b982aaf1fa86178072a56a93d17fd208b
   - id: forge_npwd
     name: forge-npwd
     slug: forge-npwd
@@ -684,6 +812,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: v3.15.3
+      asset: forge-npwd-3.15.3.zip
+      sha256: bf8a08502d82c2379a50e1449cb4923a0a217b50dcffd68793fbd36623148f2f
   - id: forge_npwd_banking
     name: forge-npwd-banking
     slug: forge-npwd-banking
@@ -699,6 +831,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-npwd-banking-1.0.3.zip
+      sha256: 554bd6f05a515ad72ef91af0fe390124c6b4e77c7f54d4addce6f3205457e70d
   - id: forge_npwd_garage
     name: forge-npwd-garage
     slug: forge-npwd-garage
@@ -714,6 +850,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-npwd-garage-1.0.3.zip
+      sha256: 7b123ed8c45d4d941d9f836dbc6cdd7d801d03f2e7b6e69246ae3b48a539b75d
   - id: forge_npwd_housing
     name: forge-npwd-housing
     slug: forge-npwd-housing
@@ -729,6 +869,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-npwd-housing-1.0.3.zip
+      sha256: 9b657cbed4cf13b686d31552d39e6e428e95f1a055d31ee535c18b4769c922ec
   - id: forge_npwd_mail
     name: forge-npwd-mail
     slug: forge-npwd-mail
@@ -744,6 +888,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-npwd-mail-1.0.3.zip
+      sha256: 938a75891c37243c0636bdd2e62053e57276ec3ca9d647bb4fb9b9a563382ea3
   - id: forge_npwd_management
     name: forge-npwd-management
     slug: forge-npwd-management
@@ -759,6 +907,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-npwd-management-1.0.3.zip
+      sha256: 5360eb1f19d93ff2ee874da903f595441874765538e99c22b5b955227367fa42
   - id: forge_npwd_shop
     name: forge-npwd-shop
     slug: forge-npwd-shop
@@ -774,6 +926,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 1.0.3
+      asset: forge-npwd-shop-1.0.3.zip
+      sha256: ea8e3e34dd8579b1b5a5f7196ae010f19dab1b9ef88bf5c08107b0cff775f48c
   - id: forge_npwd_weather
     name: forge-npwd-weather
     slug: forge-npwd-weather
@@ -789,6 +945,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 2.0.3
+      asset: forge-npwd-weather-2.0.3.zip
+      sha256: 9f20b6e5c19d6a93642349e82b4ca273ff8586eea7b52e75b8ad89bc07ef8bb3
   - id: mm_radio
     name: mm_radio
     slug: mm_radio
@@ -804,6 +964,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 0.2.4
+      asset: mm_radio-0.2.4.zip
+      sha256: 8a7d0ad3d7fb1b468f5e63531667cd8b30fa823fc00951befc9d1180b4b034e1
   - id: pma_voice
     name: pma-voice
     slug: pma-voice
@@ -819,6 +983,10 @@ scripts:
     tags:
       - forge
       - padrão
+    lockedRelease:
+      tag: 7.0.4
+      asset: pma-voice-7.0.4.zip
+      sha256: e2a93223b34e8c7e1788562c6a762e5f649ee7611ba532e1b574f92f69c54353
 recipeResources:
   - slug: mapmanager
     directory: "[cfx-default]/[managers]"
