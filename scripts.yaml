@@ -45,7 +45,7 @@ scripts:
     description: "Recurso padrão da Forge Framework: forge-chat."
     repoUrl: https://github.com/Framework-Forge/forge-chat
     version: latest
-    verifiedVersion: 1.4.3
+    verifiedVersion: 1.4.4
     releasePolicy: latest-stable
     default: true
     isCore: false
@@ -60,7 +60,7 @@ scripts:
     description: Núcleo autoritativo da Forge Framework.
     repoUrl: https://github.com/Framework-Forge/forge-core
     version: latest
-    verifiedVersion: 1.1.5
+    verifiedVersion: 1.1.6
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -68,9 +68,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.1.5
-      asset: forge-core-1.1.5.zip
-      sha256: 50376dd42421ac180887172fb99378f2c02ab2aaf1f7b17cadb011136f1301e7
+      tag: 1.1.6
+      asset: forge-core-1.1.6.zip
+      sha256: 039d727552c1007760adfdeac5ac99e87d015938086374265f820f12489cb0c5
   - id: forge_crafting
     name: forge-crafting
     slug: forge-crafting
@@ -229,7 +229,7 @@ scripts:
     description: Integrações e compatibilidade pública da Forge Framework.
     repoUrl: https://github.com/Pierremoraes-ofc/pr_bridge
     version: latest
-    verifiedVersion: 1.4.13
+    verifiedVersion: 1.4.14
     releasePolicy: locked-stable
     default: true
     isCore: true
@@ -237,9 +237,9 @@ scripts:
       - forge
       - padrão
     lockedRelease:
-      tag: 1.4.13
-      asset: pr_bridge-1.4.13.zip
-      sha256: c6e0f85e3b891e997effa2b89d011eba5caf304a6cc8f554f215c39aab4b3bf8
+      tag: 1.4.14
+      asset: pr_bridge-1.4.14.zip
+      sha256: 8ec7ccd170725da888a6235a06aa9ddbeb6b53040af5d9009f60804a260f763d
   - id: forge_boss
     name: Forge Boss
     slug: forge-boss

@@ -1,8 +1,8 @@
 # Forge Project — receitas do Hub
 
 - `forge-main.yaml`: configura a base e inclui o SQL padrão e os CFGs. Os arquivos em `files/` são as fontes legíveis desses conteúdos.
-- `scripts.yaml`: catálogo de 53 scripts padrão, com 3 recursos CFX em `recipeResources`. O Forge Boss faz parte da seleção padrão e ainda precisa de uma release estável com ZIP público. A instalação Completa exige esse pacote. A Custom mantém os obrigatórios e instala os opcionais selecionados e suas dependências. O Hub 1.1.3 fixa tag e SHA-256 dos recursos acoplados ao boot. O oxmysql oficial e os demais recursos usam a última release estável.
-- `story.yaml`: catálogo separado da loja. Contém os seis scripts opcionais da Loja. Os itens não entram na instalação padrão.
+- `scripts.yaml`: catálogo de 52 scripts padrão, com 3 recursos CFX em `recipeResources`. O Forge Boss faz parte da seleção padrão e tem uma release estável com ZIP público. A instalação Completa exige esse pacote. A Custom mantém os obrigatórios e instala os opcionais selecionados e suas dependências. O Hub 1.1.3 fixa tag e SHA-256 dos recursos acoplados ao boot. O oxmysql oficial e os demais recursos usam a última release estável.
+- `story.yaml`: catálogo separado da loja. Contém os dez scripts opcionais da Loja, incluindo dois itens de apoiadores em repositórios privados. Os itens não entram na instalação padrão.
 - `forge-main-example.yaml` no Hub acompanha o conteúdo da receita atual; não deve manter dependências antigas.
 - `releases.lock.json`: registro das publicações conferidas, para revisão e geração dos catálogos.
 
@@ -10,7 +10,7 @@ Não instalar `qbx_core` ou `ox_lib` separados. As compatibilidades são forneci
 
 O `oxmysql` vem da release oficial. Os três recursos padrão CFX vêm de `citizenfx/cfx-server-data`, com commit completo registrado; são a única exceção controlada à exigência de pacotes de release. Não é feito clone de scripts Forge nem compilação no computador do cliente.
 
-O SQL incluído é o arquivo `resources/Docs/database.sql`, SHA-256 `e79f3af11240197a9ccff9d1cbef3fa1305a95dbfa5edb9ce12823509be3d654`, com a tabela bans incluida para instalacoes novas. Identificadores administrativos de desenvolvimento foram retirados dos modelos; o assistente fornece os dados do proprietário.
+O SQL incluído é o arquivo `resources/Docs/database.sql`, SHA-256 `e79f3af11240197a9ccff9d1cbef3fa1305a95dbfa5edb9ce12823509be3d654`, com a tabela bans incluida para instalacoes novas. Os modelos usam os dados do proprietário informados no Hub. O instalador cria os vínculos ACE para os identificadores Discord, Cfx.re e Rockstar fornecidos e válidos. A chave de hospedagem Cfx.re fica no campo de licença do servidor.
 
 Para gerar e conferir as cópias, execute a partir do código do Hub (Forge-Installer), não do clone isolado de receitas:
 
