@@ -1,0 +1,1443 @@
+# Forge Project | Receita direta do txAdmin.
+# Snapshot dos CFGs, banco e catálogo publicados no commit b69a460162d4bc0ed0e41bff95087cb8d29983c4.
+$engine: 3
+$onesync: on
+name: Forge Legacy
+version: 1.0.0
+author: Forge Project
+description: Instala a base padrao Forge Legacy diretamente no txAdmin com os recursos, CFGs e SQL da receita oficial do Forge Project.
+variables:
+  serverDesc: Servidor Forge Framework
+  serverTags: forge,brasil,roleplay
+  locale: pt-BR
+  gameBuild: "3258"
+  discordLink: ""
+  welcomeMessage: Bem-vindo ao Forge Legacy!
+  chatJoinMessage: "%s entrou no servidor."
+  chatQuitMessage: "%s saiu do servidor."
+  prEnvironment: production
+tasks:
+  - action: connect_database
+  - action: download_github
+    src: https://github.com/citizenfx/cfx-server-data
+    ref: c6afa3909c763e3327ed76825e78453286c99f05
+    subpath: resources
+    dest: ./tmp/forge-legacy-deploy/cfx-default
+  - action: copy_path
+    src: ./tmp/forge-legacy-deploy/cfx-default/[managers]/mapmanager
+    dest: ./resources/[cfx-default]/[managers]/mapmanager
+    overwrite: false
+  - action: copy_path
+    src: ./tmp/forge-legacy-deploy/cfx-default/[managers]/spawnmanager
+    dest: ./resources/[cfx-default]/[managers]/spawnmanager
+    overwrite: false
+  - action: copy_path
+    src: ./tmp/forge-legacy-deploy/cfx-default/[system]/baseevents
+    dest: ./resources/[cfx-default]/[system]/baseevents
+    overwrite: false
+  - action: download_file
+    url: https://github.com/overextended/oxmysql/releases/latest/download/oxmysql.zip
+    path: ./tmp/forge-legacy-deploy/oxmysql.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/oxmysql.zip
+    dest: ./tmp/forge-legacy-deploy/oxmysql
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/oxmysql/oxmysql
+    dest: ./resources/[ox]/oxmysql
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/oxmysql.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/glitch-minigames/releases/download/2.2.3/glitch-minigames-2.2.3.zip
+    path: ./tmp/forge-legacy-deploy/glitch-minigames.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/glitch-minigames.zip
+    dest: ./tmp/forge-legacy-deploy/glitch-minigames
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/glitch-minigames/glitch-minigames
+    dest: ./resources/[standalone]/glitch-minigames
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/glitch-minigames.zip
+  - action: download_file
+    url: https://github.com/Pierremoraes-ofc/pr_bridge/releases/download/1.4.16/pr_bridge-1.4.16.zip
+    path: ./tmp/forge-legacy-deploy/pr_bridge.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/pr_bridge.zip
+    dest: ./tmp/forge-legacy-deploy/pr_bridge
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/pr_bridge/pr_bridge
+    dest: ./resources/[forge]/pr_bridge
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/pr_bridge.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-core/releases/download/1.1.9/forge-core-1.1.9.zip
+    path: ./tmp/forge-legacy-deploy/forge-core.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-core.zip
+    dest: ./tmp/forge-legacy-deploy/forge-core
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-core/forge-core
+    dest: ./resources/[forge]/forge-core
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-core.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/ox_inventory/releases/download/2.47.13/ox_inventory-2.47.13.zip
+    path: ./tmp/forge-legacy-deploy/ox_inventory.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/ox_inventory.zip
+    dest: ./tmp/forge-legacy-deploy/ox_inventory
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/ox_inventory/ox_inventory
+    dest: ./resources/[ox]/ox_inventory
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/ox_inventory.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/Renewed-Banking/releases/download/2.1.7/Renewed-Banking-2.1.7.zip
+    path: ./tmp/forge-legacy-deploy/Renewed-Banking.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/Renewed-Banking.zip
+    dest: ./tmp/forge-legacy-deploy/Renewed-Banking
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/Renewed-Banking/Renewed-Banking
+    dest: ./resources/[standalone]/Renewed-Banking
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/Renewed-Banking.zip
+  - action: download_file
+    url: https://github.com/Pierremoraes-ofc/pr_carkeys/releases/download/1.3.4/pr_carkeys-1.3.4.zip
+    path: ./tmp/forge-legacy-deploy/pr_carkeys.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/pr_carkeys.zip
+    dest: ./tmp/forge-legacy-deploy/pr_carkeys
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/pr_carkeys/pr_carkeys
+    dest: ./resources/[vehicle_system]/pr_carkeys
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/pr_carkeys.zip
+  - action: download_file
+    url: https://github.com/Pierremoraes-ofc/pr_3dsound/releases/download/4.0.3/pr_3dsound-4.0.3.zip
+    path: ./tmp/forge-legacy-deploy/pr_3dsound.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/pr_3dsound.zip
+    dest: ./tmp/forge-legacy-deploy/pr_3dsound
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/pr_3dsound/pr_3dsound
+    dest: ./resources/[standalone]/pr_3dsound
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/pr_3dsound.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/ox_doorlock/releases/download/1.22.4/ox_doorlock-1.22.4.zip
+    path: ./tmp/forge-legacy-deploy/ox_doorlock.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/ox_doorlock.zip
+    dest: ./tmp/forge-legacy-deploy/ox_doorlock
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/ox_doorlock/ox_doorlock
+    dest: ./resources/[ox]/ox_doorlock
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/ox_doorlock.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-loadscreen/releases/download/1.0.3/forge-loadscreen-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-loadscreen.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-loadscreen.zip
+    dest: ./tmp/forge-legacy-deploy/forge-loadscreen
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-loadscreen/forge-loadscreen
+    dest: ./resources/[forge]/forge-loadscreen
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-loadscreen.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/space_spawn/releases/download/1.0.5/space_spawn-1.0.5.zip
+    path: ./tmp/forge-legacy-deploy/space_spawn.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/space_spawn.zip
+    dest: ./tmp/forge-legacy-deploy/space_spawn
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/space_spawn/space_spawn
+    dest: ./resources/[forge]/space_spawn
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/space_spawn.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-radialmenu/releases/download/0.1.3/forge-radialmenu-0.1.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-radialmenu.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-radialmenu.zip
+    dest: ./tmp/forge-legacy-deploy/forge-radialmenu
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-radialmenu/forge-radialmenu
+    dest: ./resources/[forge]/forge-radialmenu
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-radialmenu.zip
+  - action: download_file
+    url: https://github.com/Pierremoraes-ofc/pr_mileage/releases/download/2.3.5/pr_mileage-2.3.5.zip
+    path: ./tmp/forge-legacy-deploy/pr_mileage.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/pr_mileage.zip
+    dest: ./tmp/forge-legacy-deploy/pr_mileage
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/pr_mileage/pr_mileage
+    dest: ./resources/[vehicle_system]/pr_mileage
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/pr_mileage.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-smallresources/releases/download/1.0.3/forge-smallresources-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-smallresources.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-smallresources.zip
+    dest: ./tmp/forge-legacy-deploy/forge-smallresources
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-smallresources/forge-smallresources
+    dest: ./resources/[forge]/forge-smallresources
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-smallresources.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-garage/releases/download/1.4.9/forge-garage-1.4.9.zip
+    path: ./tmp/forge-legacy-deploy/forge-garage.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-garage.zip
+    dest: ./tmp/forge-legacy-deploy/forge-garage
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-garage/forge-garage
+    dest: ./resources/[forge]/forge-garage
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-garage.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-chat/releases/download/1.4.6/forge-chat-1.4.6.zip
+    path: ./tmp/forge-legacy-deploy/forge-chat.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-chat.zip
+    dest: ./tmp/forge-legacy-deploy/forge-chat
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-chat/forge-chat
+    dest: ./resources/[forge]/forge-chat
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-chat.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-dk/releases/download/2.0.3/forge-dk-2.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-dk.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-dk.zip
+    dest: ./tmp/forge-legacy-deploy/forge-dk
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-dk/forge-dk
+    dest: ./resources/[forge]/forge-dk
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-dk.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-crafting/releases/download/1.0.3/forge-crafting-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-crafting.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-crafting.zip
+    dest: ./tmp/forge-legacy-deploy/forge-crafting
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-crafting/forge-crafting
+    dest: ./resources/[forge]/forge-crafting
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-crafting.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/pma-voice/releases/download/7.0.4/pma-voice-7.0.4.zip
+    path: ./tmp/forge-legacy-deploy/pma-voice.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/pma-voice.zip
+    dest: ./tmp/forge-legacy-deploy/pma-voice
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/pma-voice/pma-voice
+    dest: ./resources/[voice]/pma-voice
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/pma-voice.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-siren/releases/download/2.0.3/forge-siren-2.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-siren.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-siren.zip
+    dest: ./tmp/forge-legacy-deploy/forge-siren
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-siren/forge-siren
+    dest: ./resources/[forge]/forge-siren
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-siren.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-hud/releases/download/2.2.3/forge-hud-2.2.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-hud.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-hud.zip
+    dest: ./tmp/forge-legacy-deploy/forge-hud
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-hud/forge-hud
+    dest: ./resources/[forge]/forge-hud
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-hud.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-pause/releases/download/0.1.5/forge-pause-0.1.5.zip
+    path: ./tmp/forge-legacy-deploy/forge-pause.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-pause.zip
+    dest: ./tmp/forge-legacy-deploy/forge-pause
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-pause/forge-pause
+    dest: ./resources/[forge]/forge-pause
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-pause.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-jobcenter/releases/download/1.2.3/forge-jobcenter-1.2.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-jobcenter.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-jobcenter.zip
+    dest: ./tmp/forge-legacy-deploy/forge-jobcenter
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-jobcenter/forge-jobcenter
+    dest: ./resources/[forge]/forge-jobcenter
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-jobcenter.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-boss/releases/download/0.6.1/forge-boss-0.6.1.zip
+    path: ./tmp/forge-legacy-deploy/forge-boss.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-boss.zip
+    dest: ./tmp/forge-legacy-deploy/forge-boss
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-boss/forge-boss
+    dest: ./resources/[pierre]/forge-boss
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-boss.zip
+  - action: download_file
+    url: https://github.com/Pierremoraes-ofc/pr_animateConfig/releases/download/1.2.8/pr_animateConfig-1.2.8.zip
+    path: ./tmp/forge-legacy-deploy/pr_animateConfig.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/pr_animateConfig.zip
+    dest: ./tmp/forge-legacy-deploy/pr_animateConfig
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/pr_animateConfig/pr_animateConfig
+    dest: ./resources/[forge]/pr_animateConfig
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/pr_animateConfig.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-appearance/releases/download/v5.7.2/forge-appearance-5.7.2-gratuito.zip
+    path: ./tmp/forge-legacy-deploy/forge-appearance.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-appearance.zip
+    dest: ./tmp/forge-legacy-deploy/forge-appearance
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-appearance/forge-appearance
+    dest: ./resources/[clothing]/forge-appearance
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-appearance.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-pack-clothing/releases/download/1.0.3/forge-pack-clothing-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-pack-clothing.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-pack-clothing.zip
+    dest: ./tmp/forge-legacy-deploy/forge-pack-clothing
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-pack-clothing/forge-pack-clothing
+    dest: ./resources/[clothing]/forge-pack-clothing
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-pack-clothing.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/Renewed-Weathersync/releases/download/3.0.4/Renewed-Weathersync-3.0.4.zip
+    path: ./tmp/forge-legacy-deploy/Renewed-Weathersync.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/Renewed-Weathersync.zip
+    dest: ./tmp/forge-legacy-deploy/Renewed-Weathersync
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/Renewed-Weathersync/Renewed-Weathersync
+    dest: ./resources/[standalone]/Renewed-Weathersync
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/Renewed-Weathersync.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/scully_emotemenu/releases/download/2.0.12/scully_emotemenu-2.0.12.zip
+    path: ./tmp/forge-legacy-deploy/scully_emotemenu.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/scully_emotemenu.zip
+    dest: ./tmp/forge-legacy-deploy/scully_emotemenu
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/scully_emotemenu/scully_emotemenu
+    dest: ./resources/[standalone]/scully_emotemenu
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/scully_emotemenu.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/Syn_Sit/releases/download/1.0.8/Syn_Sit-1.0.8.zip
+    path: ./tmp/forge-legacy-deploy/Syn_Sit.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/Syn_Sit.zip
+    dest: ./tmp/forge-legacy-deploy/Syn_Sit
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/Syn_Sit/Syn_Sit
+    dest: ./resources/[standalone]/Syn_Sit
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/Syn_Sit.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/screencapture/releases/download/v0.13.2/screencapture-0.13.2.zip
+    path: ./tmp/forge-legacy-deploy/screencapture.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/screencapture.zip
+    dest: ./tmp/forge-legacy-deploy/screencapture
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/screencapture/screencapture
+    dest: ./resources/[standalone]/screencapture
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/screencapture.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/xt-prison/releases/download/1.4.13/xt-prison-1.4.13.zip
+    path: ./tmp/forge-legacy-deploy/xt-prison.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/xt-prison.zip
+    dest: ./tmp/forge-legacy-deploy/xt-prison
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/xt-prison/xt-prison
+    dest: ./resources/[standalone]/xt-prison
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/xt-prison.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/ps-dispatch/releases/download/3.0.3/ps-dispatch-3.0.3.zip
+    path: ./tmp/forge-legacy-deploy/ps-dispatch.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/ps-dispatch.zip
+    dest: ./tmp/forge-legacy-deploy/ps-dispatch
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/ps-dispatch/ps-dispatch
+    dest: ./resources/[standalone]/ps-dispatch
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/ps-dispatch.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/mm_radio/releases/download/0.2.4/mm_radio-0.2.4.zip
+    path: ./tmp/forge-legacy-deploy/mm_radio.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/mm_radio.zip
+    dest: ./tmp/forge-legacy-deploy/mm_radio
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/mm_radio/mm_radio
+    dest: ./resources/[voice]/mm_radio
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/mm_radio.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd/releases/download/v3.15.3/forge-npwd-3.15.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd/forge-npwd
+    dest: ./resources/[voice]/forge-npwd
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd-shop/releases/download/1.0.3/forge-npwd-shop-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd-shop.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd-shop.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd-shop
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd-shop/forge-npwd-shop
+    dest: ./resources/[forge]/forge-npwd-shop
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd-shop.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd-banking/releases/download/1.0.3/forge-npwd-banking-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd-banking.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd-banking.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd-banking
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd-banking/forge-npwd-banking
+    dest: ./resources/[voice]/forge-npwd-banking
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd-banking.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd-weather/releases/download/2.0.3/forge-npwd-weather-2.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd-weather.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd-weather.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd-weather
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd-weather/forge-npwd-weather
+    dest: ./resources/[voice]/forge-npwd-weather
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd-weather.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd-garage/releases/download/1.0.3/forge-npwd-garage-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd-garage.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd-garage.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd-garage
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd-garage/forge-npwd-garage
+    dest: ./resources/[voice]/forge-npwd-garage
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd-garage.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd-management/releases/download/1.0.3/forge-npwd-management-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd-management.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd-management.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd-management
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd-management/forge-npwd-management
+    dest: ./resources/[voice]/forge-npwd-management
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd-management.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd-mail/releases/download/1.0.3/forge-npwd-mail-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd-mail.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd-mail.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd-mail
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd-mail/forge-npwd-mail
+    dest: ./resources/[voice]/forge-npwd-mail
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd-mail.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-npwd-housing/releases/download/1.0.3/forge-npwd-housing-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/forge-npwd-housing.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-npwd-housing.zip
+    dest: ./tmp/forge-legacy-deploy/forge-npwd-housing
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-npwd-housing/forge-npwd-housing
+    dest: ./resources/[voice]/forge-npwd-housing
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-npwd-housing.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-housing/releases/download/2.0.11/forge-housing-2.0.11.zip
+    path: ./tmp/forge-legacy-deploy/forge-housing.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-housing.zip
+    dest: ./tmp/forge-legacy-deploy/forge-housing
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-housing/forge-housing
+    dest: ./resources/[housing]/forge-housing
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-housing.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/forge-realtor/releases/download/2.0.4/forge-realtor-2.0.4.zip
+    path: ./tmp/forge-legacy-deploy/forge-realtor.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/forge-realtor.zip
+    dest: ./tmp/forge-legacy-deploy/forge-realtor
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/forge-realtor/forge-realtor
+    dest: ./resources/[housing]/forge-realtor
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/forge-realtor.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/cdn-fuel/releases/download/2.2.3/cdn-fuel-2.2.3.zip
+    path: ./tmp/forge-legacy-deploy/cdn-fuel.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/cdn-fuel.zip
+    dest: ./tmp/forge-legacy-deploy/cdn-fuel
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/cdn-fuel/cdn-fuel
+    dest: ./resources/[vehicle_system]/cdn-fuel
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/cdn-fuel.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/bob74_ipl/releases/download/2.6.3/bob74_ipl-2.6.3.zip
+    path: ./tmp/forge-legacy-deploy/bob74_ipl.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/bob74_ipl.zip
+    dest: ./tmp/forge-legacy-deploy/bob74_ipl
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/bob74_ipl/bob74_ipl
+    dest: ./resources/[mapping]/bob74_ipl
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/bob74_ipl.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/patoche_paleto_airport/releases/download/1.0.3/patoche_paleto_airport-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/patoche_paleto_airport.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/patoche_paleto_airport.zip
+    dest: ./tmp/forge-legacy-deploy/patoche_paleto_airport
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/patoche_paleto_airport/patoche_paleto_airport
+    dest: ./resources/[mapping]/patoche_paleto_airport
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/patoche_paleto_airport.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/driver_license/releases/download/1.1.3/driver_license-1.1.3.zip
+    path: ./tmp/forge-legacy-deploy/driver_license.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/driver_license.zip
+    dest: ./tmp/forge-legacy-deploy/driver_license
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/driver_license/driver_license
+    dest: ./resources/[mapping]/driver_license
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/driver_license.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/paletopd/releases/download/1.0.3/paletopd-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/paletopd.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/paletopd.zip
+    dest: ./tmp/forge-legacy-deploy/paletopd
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/paletopd/paletopd
+    dest: ./resources/[mapping]/paletopd
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/paletopd.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/prision_bolingbroke/releases/download/1.0.3/prision_bolingbroke-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/prision_bolingbroke.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/prision_bolingbroke.zip
+    dest: ./tmp/forge-legacy-deploy/prision_bolingbroke
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/prision_bolingbroke/prision_bolingbroke
+    dest: ./resources/[mapping]/prision_bolingbroke
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/prision_bolingbroke.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/ped_model/releases/download/1.0.3/ped_model-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/ped_model.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/ped_model.zip
+    dest: ./tmp/forge-legacy-deploy/ped_model
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/ped_model/ped_model
+    dest: ./resources/[props-and-peds]/ped_model
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/ped_model.zip
+  - action: download_file
+    url: https://github.com/Framework-Forge/props/releases/download/1.0.3/props-1.0.3.zip
+    path: ./tmp/forge-legacy-deploy/props.zip
+    timeoutSeconds: 600
+  - action: unzip
+    src: ./tmp/forge-legacy-deploy/props.zip
+    dest: ./tmp/forge-legacy-deploy/props
+    timeoutSeconds: 300
+  - action: move_path
+    src: ./tmp/forge-legacy-deploy/props/props
+    dest: ./resources/[props-and-peds]/props
+    overwrite: false
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy/props.zip
+  - action: download_file
+    url: https://raw.githubusercontent.com/Framework-Forge/txadmin-recipe/b69a460162d4bc0ed0e41bff95087cb8d29983c4/files/database.sql
+    path: ./tmp/forge-legacy-deploy/database.sql
+  - action: query_database
+    file: ./tmp/forge-legacy-deploy/database.sql
+    timeoutSeconds: 300
+  - action: write_file
+    file: ./voice.cfg
+    data: |
+      # All of the configs here are set using setr [voice_configOption] [type]
+      # These convars are not FXServer specific. These are meant to be used for pma-voice. If you use a different voice system don't reference this file.
+
+      # =========================================================
+      # ==================== Audio Options ======================
+      # =========================================================
+
+      # The following 3 are audio options. Only use one at a time. Don't enable voice_use3dAudio & voice_useNativeAudio at the same time.
+
+      # Uses the games native audio, will add 3d sound, echo, reverb, and more. Required for submixes to work
+      # Default: false
+      # Type: boolean
+      setr voice_useNativeAudio true
+      setr voice_useSendingRangeOnly false
+
+      # Uses 2d audio, will result in same volume sound no matter where they're at until they leave proximity.
+      # Default: false
+      # Type: boolean
+      # setr voice_use2dAudio false
+
+      # Enables the use of 3D audio for voice communication.
+      # Default: true
+      # Type: boolean
+      # setr voice_use3dAudio false
+
+      # Only allows you to hear people within your hear/send range, prevents people from connecting to your mumble server and trolling. Recommended to leave this off.
+      # Default: false
+      # Type: boolean
+      # setr voice_useSendingRangeOnly false
+
+      # =========================================================
+      # =================== General Settings ====================
+      # =========================================================
+
+      # Enables the built in user interface
+      # Default: 1
+      # Type: integer
+      setr voice_enableUi 1
+
+      # Enables the usage of the F11 proximity key, if disabled players are stuck on the first proximity
+      # Default: 1
+      # Type: integer
+      setr voice_enableProximityCycle 1
+
+      # The default key to cycle the players proximity. You can find a list of valid keys in the Cfx docs: https://docs.fivem.net/docs/game-references/input-mapper-parameter-ids/keyboard/
+      # Default: "F11"
+      # Type: string
+      setr voice_defaultCycle "GRAVE"
+
+      # The default volume to set the radio to (has to be between 1 and 100)
+      # Default: 30
+      # Type: integer
+      setr voice_defaultRadioVolume 60
+
+      # The default volume to set the call to (has to be between 1 and 100)
+      # Default: 60
+      # Type: integer
+      setr voice_defaultCallVolume 80
+
+      # Default proximity voice value when player joins server. (1:Whisper, 2:Normal, 3:Shouting)
+      # Default: 2
+      # Type: integer
+      setr voice_defaultVoiceMode 2
+
+      # Enables the radio sub-modules
+      # Default: 1
+      # Type: integer
+      setr voice_enableRadios 1
+
+      # Enables the call sub-modules
+      # Default: 1
+      # Type: integer
+      setr voice_enableCalls 1
+
+      # Enables the submix which adds a radio/call style submix to their voice NOTE: Submixs require native audio
+      # Default: 1
+      # Type: integer
+      setr voice_enableSubmix	1
+
+      # Forge Siren: megafone autorizado pelo servidor (alcance padrao: 35m).
+      setr voice_enableMegaphone 1
+      setr voice_megaphoneMaxRange 50
+
+      # Retorno local com filtro: somente durante transmissao autorizada.
+      # A interface solicita permissao de microfone ao jogador, nao grava audio.
+      setr voice_megaphoneMonitor 1
+      # Volume de 0 a 100, nao altera o volume para outros jogadores.
+      setr voice_megaphoneMonitorVolume 30
+
+      # Enables (grab shoulder mic) animation while talking on the radio.
+      # Default: 1
+      # Type: integer
+      setr voice_enableRadioAnim 1
+
+      # The default key to use the radio. You can find a list of valid keys in the FiveM docs: https://docs.fivem.net/docs/game-references/input-mapper-parameter-ids/keyboard/
+      # Default: "LMENU"
+      # Type: string
+      setr voice_defaultRadio "LMENU"
+
+      # How often the UI/Proximity is refreshed
+      # Default: 200
+      # Type: integer
+      setr voice_refreshRate 200
+
+      # Whether or not to allow players to set their audio intents (you can see more here: https://docs.fivem.net/natives/?_0x6383526B)
+      # Default: 1
+      # Type: integer
+      setr voice_allowSetIntent 1
+
+      # 1 for basic logs, 4 for verbose logs
+      # Default: 0
+      # Type: integer
+      setr voice_debugMode 0
+
+      # =========================================================
+      # ================= External Mumble Server ================
+      # =========================================================
+
+      # The external address to use to connect to the mumble server
+      # Default: ""
+      # Type: string
+      # setr voice_externalAddress "127.0.0.1"
+
+      # The external port to use
+      # Default: 0
+      # Type: integer
+      # setr voice_externalPort 64738
+
+      # THE FOLLOWING CONVARS SHOULD ONLY BE USED ON THE ACTUAL EXTERNAL MUMBLE SERVER
+
+      # Disables players being allowed to join the server, should only be used if you're using a FXServer as a external mumble server.
+      # Default: 0
+      # Type: integer
+      # setr voice_externalDisallowJoin 0
+
+      # Hides the mumble address in logs NOTE: You should only care to hide this for a external server.
+      # Default: 1
+      # Type: integer
+      # setr voice_hideEndpoints 1
+  - action: write_file
+    file: ./ox.cfg
+    data: |
+      ##############
+      ### COMPATIBILIDADE PR BRIDGE ###
+      ##############
+
+      # Cores da integração visual do PR Bridge
+      setr ox:primaryColor blue
+      setr ox:primaryShade 8
+
+      # Preferência de idioma da integração visual
+      setr ox:userLocales 0
+
+      # Carregar arquivo de idioma específico de dados/localidades
+      # Idioma do inventário definido por pr_bridge:locale.
+
+      # Registro
+      # Para ativar o registro em log, escolha um provedor de serviços e siga as instruções aqui: https://github.com/Pierremoraes-ofc/pr_bridge
+
+      # set ox:logger "fivemanage"
+      # defina cincomanage:key "YOUR_API_KEY"
+
+      ####################
+      ### OX INVENTORY ###
+      ####################
+
+      ## Shared
+
+      # Ative funções e manipuladores de eventos específicos (suportados: ox, esx, qbx, nd)
+      setr inventory:framework "forge"
+
+      # Número de slots para inventários de jogadores
+      setr inventory:slots 20
+
+      # Capacidade máxima de carga para jogadores, em gramas (será automaticamente convertida em quilogramas no jogo)
+      setr inventory:weight 20000
+
+      # Suporte integrado para esconderijos, lojas e crafting pelo target nativo do pr_bridge
+      setr inventory:target true
+
+      # Empregos com acesso ao arsenal policial, armários de evidências, etc.
+      setr inventory:police ["police", "bcso", "sasp"]
+
+      ## Cliente
+
+      # O URL para carregar imagens de itens
+      setr inventory:imagepath "nui://ox_inventory/web/images"
+
+      # As armas serão recarregadas após atingir 0 munição
+      setr inventory:autoreload false
+
+      # Desfoque a tela ao acessar o inventário
+      setr inventory:screenblur true
+
+      # Teclas de atalho padrão para acessar inventários primários e secundários e barra de atalho
+      setr inventory:keys ["TAB", "K", "F1"]
+
+      # Habilitar ação de controle quando o inventário estiver aberto
+      setr inventory:enablekeys [249]
+
+      # As armas devem ser apontadas antes de disparar
+      setr inventory:aimedfiring false
+
+      # Mostrar uma lista de todos os jogadores próximos ao dar itens
+      setr inventory:giveplayerlist true
+
+      # Ativar animações de armas ao colocar no coldre
+      setr inventory:weaponanims false
+
+      # Alternar notificações de itens (adicionar/remover)
+      setr inventory:itemnotify true
+
+      # Alternar notificações de itens de armas (equipar/coldre)
+      setr inventory:weaponnotify true
+
+      # Desative os marcadores de queda e gere um acessório
+      setr inventory:dropprops true
+
+      # Defina o modelo padrão usado para drop props
+      setr inventory:dropmodel "prop_med_bag_01b"
+
+      # Desarme o jogador se uma arma inesperada estiver em uso (ou seja, não usou o item da arma)
+      setr inventory:weaponmismatch true
+
+      # Ignorar verificações de incompatibilidade de armas para o tipo de arma fornecido (por exemplo, ['WEAPON_SHOVEL', 'WEAPON_HANDCUFFS'])
+      setr inventory:ignoreweapons []
+
+      # Suprimir coletas de armas e munições
+      setr inventory:suppresspickups 1
+
+      ## Servidor
+
+      # Compare a versão atual com a versão mais recente no GitHub
+      set inventory:versioncheck true
+
+      # Os stashes serão apagados após permanecerem inalterados pelo tempo determinado
+      set inventory:clearstashes "6 MONTH"
+
+      # URL do webhook do Discord, usado para moderação de conteúdo de metadados de URL de imagem (incorporação de imagens)
+      set inventory:webhook ""
+
+      # Registro da integração do inventário (0: Desativar, 1: Padrão, 2: Incluir AddItem/RemoveItem e todas as compras na loja)
+      set inventory:loglevel 1
+
+      # Os preços dos itens flutuam nas lojas
+      set inventory:randomprices false
+
+      # O saque será gerado aleatoriamente dentro de veículos e lixeiras sem dono
+      set inventory:randomloot true
+
+      # Grau mínimo de trabalho para remover itens de armários de evidências
+      set inventory:evidencegrade 2
+
+      # Corte os espaços em branco das placas dos veículos ao verificar os veículos próprios
+      set inventory:trimplate true
+
+      # Defina o conteúdo dos inventários gerados aleatoriamente
+      # [nome do item, mínimo, máximo, chance de saque]
+      # Exemplos desativados: ["water", 1, 1], ["garbage", 1, 2, 50], ["panties", 1, 1, 5]
+      set inventory:vehicleloot [["cola",0,1],["water",0,1]]
+
+      # Possible items that can be found in a dumpster
+      set inventory:dumpsterloot [["aluminum",1,5],["metalscrap",1,5],["iron",1,5],["steel",1,5],["glass",1,5],["rubber",1,5],["plastic",1,5]]
+
+      # Set items to sync with framework accounts
+      set inventory:accounts ["money"]
+  - action: write_file
+    file: ./forge_core.cfg
+    data: |
+      # Forge Core
+      # Discord Rich Presence do Forge Project.
+      setr forge:discordAppId "1553943531268079618"
+      # Opcional: chave da imagem cadastrada em Recursos de arte.
+      setr forge:discordLargeAsset ""
+
+      # Liga ou desliga o sistema de pagamento do forge-core.
+      set forge:paycheck:enabled true
+
+      # Intervalo do pagamento em minutos.
+      # Exemplos: 10, 20, 30, 60.
+      set forge:paycheck:interval 10
+
+      # Conta onde o salario sera depositado.
+      # Opcoes: "bank", "cash", "crypto".
+      set forge:paycheck:account "bank"
+
+      # Define se o player recebe salario mesmo fora de servico.
+      set forge:paycheck:payOffDuty false
+
+      # Define se o salario sai da conta da sociedade/empresa.
+      # Se false, o dinheiro e pago diretamente pelo sistema.
+      set forge:paycheck:society false
+
+      # Percentual do salario de empregos comuns debitado da sociedade.
+      # O restante e criado pelo servidor, mas o player sempre recebe o salario integral.
+      # Empregos MEI ignoram este percentual e pagam obrigatoriamente 100% pela sociedade.
+      set forge:paycheck:societyPercent 100
+
+      # Mostra notificacao para o player quando receber salario.
+      set forge:paycheck:notify true
+
+      # Configuração do núcleo Forge
+      setr qbx:enableBridge true
+      set forge:enableQueue true
+      set forge:bucketLockdownMode "inactive"
+      set forge:discordLink "{{discordLink}}"
+      set forge:allowMethodOverrides true
+      set forge:disableOverrideWarning false
+      setr forge:motd "{{welcomeMessage}}"
+      set forge:maxJobsPerPlayer 1
+      set forge:maxGangsPerPlayer 1
+      set forge:setJobReplaces "true"
+      set forge:setGangReplaces "true"
+
+      # Anúncios do Forge Chat
+      set forge_chat:joinMessage "{{chatJoinMessage}}"
+      set forge_chat:quitMessage "{{chatQuitMessage}}"
+  - action: write_file
+    file: ./pr_bridge.cfg
+    data: |
+      # Forge Project — integração pública e compatibilidade
+      setr pr_bridge:environment {{prEnvironment}}
+      setr pr_bridge:callback:secure true
+      setr pr_bridge:locale "{{locale}}"
+      set pr_bridge:admin []
+      setr pr_bridge:target:toggleHotkey 0
+      setr pr_bridge:target:defaultHotkey RMENU
+      setr pr_bridge:target:drawSprite 24
+      setr pr_bridge:target:defaults 1
+      setr pr_bridge:target:debug 0
+      setr pr_bridge:target:leftClick 1
+  - action: write_file
+    file: ./permissions.cfg
+    data: |
+      # Forge Project — permissões da base, sem identificadores de desenvolvimento.
+      # Commands are granted explicitly below no global command wildcard.
+      add_ace group.admin forge-core.admin allow
+      add_ace group.admin forge-boss.master allow
+      add_ace group.admin forge-management.master allow
+      add_ace group.admin pr_bridge.ui.admin allow
+      add_ace group.admin forge.pause.admin allow
+      add_ace group.admin forgechat.stickers.admin allow
+      add_ace group.admin pr_bridge.developer allow
+
+      # Resources
+
+      # Ox_lib
+      add_ace resource.pr_bridge command.add_ace allow
+      add_ace resource.pr_bridge command.remove_ace allow
+      add_ace resource.pr_bridge command.add_principal allow
+      add_ace resource.pr_bridge command.remove_principal allow
+      add_ace resource.forge-core command.add_ace allow
+      add_ace resource.forge-core command.remove_ace allow
+      add_ace resource.forge-core command.add_principal allow
+      add_ace resource.forge-core command.remove_principal allow
+
+      # Ace Groups
+      add_ace group.admin admin allow
+      add_ace group.admin mod allow
+      add_ace group.admin staff allow
+      add_ace group.admin group.admin allow
+      add_ace group.admin group.mod allow
+      add_ace group.admin group.staff allow
+      add_ace group.admin qbadmin.join allow
+      add_ace group.admin command.tp allow
+      add_ace group.admin command.tpm allow
+      add_ace group.admin command.togglepvp allow
+      add_ace group.admin command.addpermission allow
+      add_ace group.admin command.removepermission allow
+      add_ace group.admin command.openserver allow
+      add_ace group.admin command.closeserver allow
+      add_ace group.admin command.car allow
+      add_ace group.admin command.dv allow
+      add_ace group.admin command.givemoney allow
+      add_ace group.admin command.setmoney allow
+      add_ace group.admin command.setjob allow
+      add_ace group.admin command.changejob allow
+      add_ace group.admin command.addjob allow
+      add_ace group.admin command.removejob allow
+      add_ace group.admin command.setgang allow
+      add_ace group.admin command.logout allow
+      add_ace group.admin command.deletechar allow
+      add_ace group.admin command.optin allow
+      add_ace group.admin command.admin allow
+      add_ace group.admin command.noclip allow
+      add_ace group.admin command.names allow
+      add_ace group.admin command.blips allow
+      add_ace group.admin command.admincar allow
+      add_ace group.admin command.setmodel allow
+      add_ace group.admin command.vec2 allow
+      add_ace group.admin command.vec3 allow
+      add_ace group.admin command.vec4 allow
+      add_ace group.admin command.heading allow
+      add_ace group.admin jobsystem allow
+      add_ace group.admin crafting allow
+      add_ace group.mod mod allow
+      add_ace group.mod staff allow
+      add_ace group.mod group.mod allow
+      add_ace group.mod group.staff allow
+      add_ace group.mod command.admin allow
+      add_ace group.mod command.noclip allow
+      add_ace group.mod command.names allow
+      add_ace group.mod command.blips allow
+      add_ace group.staff staff allow
+      add_ace group.staff support allow
+      add_ace group.staff group.staff allow
+      add_ace group.staff group.support allow
+      add_ace group.support support allow
+
+
+
+
+      # Inheritance
+      add_principal group.admin group.mod
+      add_principal group.mod group.staff
+      add_principal group.staff group.support
+
+      # Opcional: vincule outros administradores pelos identificadores reais.
+      # add_principal identifier.discord:ID_DISCORD group.admin
+      # add_principal identifier.fivem:ID_CFX group.admin
+  - action: write_file
+    file: ./scully_emotemenu.cfg
+    data: |
+      # List of keybinds here: https://docs.fivem.net/docs/game-references/input-mapper-parameter-ids/keyboard/
+
+      setr scully_emotemenu:menuPosition "top-right" # Pode ser "superior esquerdo", "superior direito", "inferior esquerdo" ou "inferior direito".
+
+      setr scully_emotemenu:menuCommands ["em", "emotemenu"] # Comandos para abrir o menu.
+
+      setr scully_emotemenu:menuKeybind "F5" # Defina como "" para desativar a chave.
+
+      setr scully_emotemenu:enableRadialMenu "true" # Você pode desativar as opções do menu radial aqui.
+
+      setr scully_emotemenu:enableEmotePreview "true" # Você pode desativar as visualizações de emotes aqui.
+
+      setr scully_emotemenu:enableEmoteBinds "true" # Você pode desativar os vínculos de emote aqui.
+
+      setr scully_emotemenu:emoteCommands ["e", "emote", "eplay"] # Comandos para reproduzir um emote.
+
+      setr scully_emotemenu:emoteCancelKey "X" # Defina como "" para desativar a chave.
+
+      setr scully_emotemenu:walkCommands ["w", "walk"] # Comandos para definir um estilo de caminhada.
+
+      setr scully_emotemenu:expressionCommands ["f", "face"] # Comandos para iniciar um cenário.
+
+      setr scully_emotemenu:preventWalkStyleAbuse "true" # Você pode desativar isso para usar a animação de corrida de estilos de caminhada.
+
+      setr scully_emotemenu:enableNSFWEmotes "true" # Você pode ativar os emotes NSFW aqui. Pode ser "verdadeiro", "falso" ou "limitado"
+
+      setr scully_emotemenu:enableGangEmotes "true" # Você pode ativar os emotes da gangue aqui.
+
+      setr scully_emotemenu:enableSocialMovementEmotes "true" # Você pode ativar os emotes do movimento social aqui.
+
+      setr scully_emotemenu:enableConsumableEmotes "false" # Você pode ativar os emotes consumíveis aqui.
+
+      setr scully_emotemenu:enableSynchronizedEmotes "true" # Você pode ativar os emotes sincronizados aqui.
+
+      setr scully_emotemenu:enableAnimalEmotes "true" # Você pode ativar os emotes do animal aqui.
+
+      setr scully_emotemenu:enableWeaponBlock "true" # Você pode ativar isso para impedir que os jogadores usem armas enquanto executam um emote.
+
+      setr scully_emotemenu:enableAimShootBlock "true" # Você pode desativar isso para permitir que os jogadores mirem e atirem enquanto executam um emote.
+
+      setr scully_emotemenu:enableEmotesInVehicles "true" # Você pode desativar isso para impedir que os jogadores façam gestos dentro dos veículos.
+
+      setr scully_emotemenu:emoteCooldown 500 # Tempo de espera em milissegundos entre fazer emotes
+
+      setr scully_emotemenu:enableEmotePlacement "true" # Você pode desativar o seletor de posição do emote em emotes com o sinalizador de posicionamento aqui.
+
+      setr scully_emotemenu:enableAutoPtfx "true" # Você pode desativar o ptfx automatizado em emotes com o sinalizador Auto aqui.
+
+      setr scully_emotemenu:ptfxKey "G" # Defina como "" para desativar a chave.
+
+      setr scully_emotemenu:handsUpIsToggle "false" # Você pode ativar isso para alternar as mãos.
+
+      setr scully_emotemenu:handsUpKey "H" # Defina como "" para desativar a chave.
+
+      setr scully_emotemenu:stanceKey "LCONTROL" # Defina como "" para desativar a chave.
+
+      setr scully_emotemenu:useCrouchOnly "false" # Defina como verdadeiro se desejar usar um sistema de agachamento em vez do sistema de postura.
+
+      setr scully_emotemenu:pointKey "B" # Defina como "" para desativar a chave.
+
+      setr scully_emotemenu:ragdollKey "U" # Defina como "" para desativar a chave.
+  - action: write_file
+    file: ./misc.cfg
+    data: |
+      # This is an aggregated list of possible helpful convars for server owners.
+      # The required artifacts version may vary so please check if said convar applies to you.
+
+      # A string variable that can be used to set the server as "private", making it not possible to join by using the server browser UI (the server connect button will be disabled).
+      # Default: "https://servers-ingress-live.fivem.net/ingress"
+      # Type: string
+      # set sv_master1 "" # Uncomment to mark the server as private
+
+      # Variance is how likely the user's id will change for a given provider (i.e. 'steam', 'ip', or 'license'). As an integer from 1-5 (default 5), from least to most likely to change.
+      # Default: 5
+      # Type: int
+      # set sv_authMaxVariance 5
+
+      # Trust is how unlikely it is for the user's identity to be spoofed by a malicious client. As an integer from 1-5 (default 1), from least to most trustworthy.
+      # (5 being a method such as external three-way authentication).
+      # Default: 1
+      # Type: int
+      # set sv_authMinTrust 1
+
+      # This helps counter proxy-based HTTP floods. Find more info here: https://docs.fivem.net/docs/server-manual/server-commands/#sv_requestparanoia-newvalue
+      # If set to level 2 greater, all requests made to info.json, dynamic.json and players.json related endpoints will return "Nope."
+      # Default: 0
+      # Type: int
+      # set sv_requestParanoia 0
+
+      # Used to block REQUEST_CONTROL_EVENT routing based on a configurable policy. Find more info here: https://docs.fivem.net/docs/server-manual/server-commands/#sv_filterrequestcontrol-mode
+      # Default: 0
+      # Type: int
+      # set sv_filterRequestControl 0
+
+      # Used if sv_filterRequestControl is set to 1 or 3. Allows you to set after how long (based on entity creation time in milliseconds) an entity should be blocked from a REQUEST_CONTROL_EVENT
+      # Default: 30000
+      # Type: int
+      # set sv_filterRequestControlSettleTimer 30000
+
+      # Used to prevent users from using modified client files. See: https://docs.fivem.net/docs/server-manual/server-commands/#sv_purelevel-level
+      # Default: 0
+      # Type: int
+      # set sv_pureLevel 0
+
+      # Used to prevent users from routing NETWORK_PLAY_SOUND_EVENT through the server, which is commonly used by malicious actors. This is set to true by default (allow routing)
+      # Default: true
+      # Type: boolean
+      # set sv_enableNetworkedSounds true
+
+      # Enabling it (by setting it to true), will allow users to route REQUEST_PHONE_EXPLOSION_EVENT through the server. The main drawback behind enabling this, is that it can also be used by malicious actors.
+      # Default: false
+      # Type: boolean
+      # set sv_enablePhoneExplosions false
+
+      # A boolean console variable introduced in server version 8540 that can be used to prevent users from routing SCRIPT_ENTITY_STATE_CHANGE_EVENT through the server, which is commonly used by malicious actors.
+      # Default: true
+      # Type: boolean
+      # set sv_enableNetworkedScriptEntityStates true
+
+      # Any profile settings can be enforced by the server by using setr to replicate it to the client.
+      # All possible settings can be found in your own FiveM installation at "C:\Users\user\AppData\Roaming\CitizenFX\fivem.cfg"
+      # The following are a few examples, but the possibilities are not limited to what is shown here.
+      # setr profile_fpsCombatroll 0 # 0: Forces the player to go in third person when combat rolling while in first person 1: leaves them in first person
+      # setr profile_fpsFieldOfView 30 # Puts the FOV to 30 when in first person
+      # setr profile_skfx 1 # 0: disables kill screen effects 1: enables them
+
+      # This will set the HTTP protocol version to 2.0 instead of 1.1. As of writing this is still experimental and may causes crashes.
+      # https://www.cloudflare.com/learning/performance/http2-vs-http1.1/ & https://github.com/citizenfx/fivem/blob/2632c6dd1a417d29cbf1e228513be15017fa29b5/code/components/citizen-server-net/src/HttpServerManager.cpp#L95
+      # Default: false
+      # Type: boolean
+      # set sv_netHttp2 false
+
+      # The following convars all have something to do with the *_LATENT_* natives. These natives were never recommended to be used and were flawed under the hood. These convars should fix that.
+      # Default: true
+      # Type: boolean
+      # setr sv_enableNetEventReassembly true
+      # If the above is set to true, you can use one of these 2 convars to set the amount of pending events to be reassembled.
+      # Default: 100
+      # Type: int
+      # setr sv_netEventReassemblyMaxPendingEvents 100 # This can be anything from 0 to 254
+      # Default: false
+      # Type: boolean
+      # setr sv_netEventReassemblyUnlimitedPendingEvents false # Allows for unlimited pending events. Disable the above convar if you want to use this one.
+
+      # Turns on certain restrictions regarding entity creation. This will apply to the whole server. (click on the native link below to see the possible options)
+      # See the native alternative to apply rules to specific buckets. https://docs.fivem.net/natives/?_0xA0F2201F, also see forge:bucketLockdownMode
+      # Default: "inactive"
+      # Type: string
+      # set sv_entityLockdown "inactive"
+
+      # You can hide the default busy spinner in the bottom right corner of the screen
+      # https://docs.fivem.net/docs/scripting-manual/nui-development/loading-screens/#busy-spinner
+      # Default: true
+      # Type: boolean
+      setr sv_showBusySpinnerOnLoadingScreen false
+  - action: write_file
+    file: ./server.cfg
+    data: |
+      # Forge Project — configuração gerada pela receita
+      {{serverEndpoints}}
+      sv_licenseKey "{{svLicense}}"
+      sv_hostname "{{serverName}}"
+      sets sv_projectName "{{serverName}}"
+      sets sv_projectDesc "{{serverDesc}}"
+      sets tags "{{serverTags}}"
+      sets locale "{{locale}}"
+      sv_maxclients {{maxClients}}
+      set sv_enforceGameBuild {{gameBuild}}
+      set onesync on
+      set mysql_connection_string "{{dbConnectionString}}"
+      setr forge:kernel true
+      setr forge:activationTimeout 120000
+      exec voice.cfg
+      exec ox.cfg
+      exec forge_core.cfg
+      exec pr_bridge.cfg
+      exec permissions.cfg
+      exec scully_emotemenu.cfg
+      exec misc.cfg
+
+      # Vínculos de administrador preenchidos pelo txAdmin.
+      {{addPrincipalsMaster}}
+
+      start mapmanager # Repositorio oficial
+      start baseevents # Repositorio oficial
+      start spawnmanager # Repositorio oficial
+      ensure oxmysql # Repositorio oficial
+      start glitch-minigames # Padrão da Forge Legacy
+      ensure pr_bridge # Padrão da Forge Legacy
+      ensure forge-core # Padrão da Forge Legacy
+      ensure ox_inventory # Padrão da Forge Legacy
+      start Renewed-Banking # Padrão da Forge Legacy
+      start pr_carkeys # Padrão da Forge Legacy
+      start pr_3dsound # Padrão da Forge Legacy
+      start ox_doorlock # Padrão da Forge Legacy
+      start forge-loadscreen # Padrão da Forge Legacy
+      start space_spawn # Padrão da Forge Legacy
+      start forge-radialmenu # Padrão da Forge Legacy
+      start pr_mileage # Padrão da Forge Legacy
+      start forge-smallresources # Padrão da Forge Legacy
+      start forge-garage # Padrão da Forge Legacy
+      start forge-chat # Padrão da Forge Legacy
+      start forge-dk # Padrão da Forge Legacy
+      start forge-crafting # Padrão da Forge Legacy
+      start pma-voice # Padrão da Forge Legacy
+      start forge-siren # Padrão da Forge Legacy
+      start forge-hud # Padrão da Forge Legacy
+      start forge-pause # Padrão da Forge Legacy
+      start forge-jobcenter # Padrão da Forge Legacy
+      start forge-boss # Padrão da Forge Legacy
+      start pr_animateConfig # Padrão da Forge Legacy
+      start forge-appearance # Padrão da Forge Legacy
+      start forge-pack-clothing # Padrão da Forge Legacy
+      start Renewed-Weathersync # Padrão da Forge Legacy
+      start scully_emotemenu # Padrão da Forge Legacy
+      start Syn_Sit # Padrão da Forge Legacy
+      start screencapture # Padrão da Forge Legacy
+      start xt-prison # Padrão da Forge Legacy
+      start ps-dispatch # Padrão da Forge Legacy
+      start mm_radio # Padrão da Forge Legacy
+      start forge-npwd # Padrão da Forge Legacy
+      start forge-npwd-shop # Padrão da Forge Legacy
+      start forge-npwd-banking # Padrão da Forge Legacy
+      start forge-npwd-weather # Padrão da Forge Legacy
+      start forge-npwd-garage # Padrão da Forge Legacy
+      start forge-npwd-management # Padrão da Forge Legacy
+      start forge-npwd-mail # Padrão da Forge Legacy
+      start forge-npwd-housing # Padrão da Forge Legacy
+      start forge-housing # Padrão da Forge Legacy
+      start forge-realtor # Padrão da Forge Legacy
+      start cdn-fuel # Padrão da Forge Legacy
+      start bob74_ipl # Padrão da Forge Legacy
+      start patoche_paleto_airport # Padrão da Forge Legacy
+      start driver_license # Padrão da Forge Legacy
+      start paletopd # Padrão da Forge Legacy
+      start prision_bolingbroke # Padrão da Forge Legacy
+      start ped_model # Padrão da Forge Legacy
+      start props # Padrão da Forge Legacy
+  - action: replace_string
+    mode: all_vars
+    file:
+      - ./server.cfg
+      - ./forge_core.cfg
+      - ./pr_bridge.cfg
+  - action: remove_path
+    path: ./tmp/forge-legacy-deploy
